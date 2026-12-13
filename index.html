@@ -214,6 +214,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .tsearch label{flex:1 1 260px;max-width:420px}
 .colpick{display:none;background:color-mix(in srgb,var(--blue) 9%,var(--bg));border-radius:10px;padding:10px 12px;gap:8px}
 .colpick.on{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+#tgrid.td-on .tool.tdc-ok h3::after{content:"Uses your data";display:inline-block;vertical-align:middle;margin-left:10px;font:700 12px/1 Figtree,system-ui,sans-serif;background:var(--green);color:#fff;border-radius:999px;padding:5px 9px}
+.cp-warn{grid-column:1/-1;font-size:13.5px;margin:4px 0 0;color:var(--red)}
 .colpick .cp-note{grid-column:1/-1;font-size:13.5px;color:var(--soft);margin:0}
 @media(min-width:760px){.tool.wide{grid-column:span 2}}
 textarea:disabled{opacity:.45}
@@ -225,7 +227,7 @@ textarea:disabled{opacity:.45}
 .set th:first-child,.set td:first-child{text-align:left}
 @media(max-width:760px){.tdata{grid-template-columns:1fr}.tdc{justify-content:flex-start}}
 </style>
-<div class="tdata"><div class="tdh"><b>Use your own data</b><span>Load a CSV file or paste a table once; then choose columns inside the Gini, Theil, poverty and concentration index tools. Survey weights are supported.</span></div>
+<div class="tdata"><div class="tdh"><b>Use your own data</b><span>Load a CSV file or paste a table once; then choose columns inside the tools marked "Uses your data": Gini, Theil, poverty, concentration index, catastrophic health spending, series growth, CAGR, tax buoyancy and sample size. Survey weights are supported.</span></div>
 <div class="tdc"><label class="fileb">Load CSV file<input type="file" id="td-file" accept=".csv,.tsv,.txt,text/csv"></label><button type="button" class="cbtn" id="td-pbtn">Paste a table</button><button type="button" class="cbtn" id="td-sample">Try sample data</button></div>
 <div id="td-pastebox" hidden><textarea id="td-paste" aria-label="Paste a table" placeholder="Paste cells copied from Excel or Google Sheets, including the header row"></textarea><button type="button" class="cbtn" id="td-use">Use this table</button></div>
 <p id="td-msg" aria-live="polite">No data loaded. The tools below work with typed or pasted numbers too.</p></div>
@@ -234,11 +236,13 @@ textarea:disabled{opacity:.45}
 <div class="tools" id="tgrid">
 
 <div class="tool" data-g="growth" style="--c:var(--blue)"><h3>Growth rate (CAGR)</h3><p class="d">Compound annual growth between two values.</p>
+<div class="colpick" id="cp-cg"></div>
 <div class="f"><label>Start value<input id="cg-a" type="number" value="100" step="any"></label><label>End value<input id="cg-b" type="number" value="185" step="any"></label><label>Years<input id="cg-n" type="number" value="8" step="any"></label></div>
 <div class="out"><b id="cg-o">–</b><span>per year, compounded</span></div></div>
 
 
 <div class="tool wide" data-g="growth" style="--c:var(--blue)"><h3>Series growth and real values</h3><p class="d">Paste a time series from Excel: year and value, plus a price index if you want real values. Get year-on-year growth, an index and the CAGR in one go.</p>
+<div class="colpick" id="cp-se"></div>
 <label>Paste columns (header row optional)<textarea id="se-v" style="min-height:120px;font:13.5px/1.45 ui-monospace,Menlo,Consolas,monospace">Year	Nominal value	Price index
 2019	150	100
 2020	145	104
@@ -263,12 +267,14 @@ textarea:disabled{opacity:.45}
 <div class="f"><label>Income (ranking variable)<textarea id="ci-r">800 1200 1500 2000 2600 3400 4500 6000</textarea></label><label>Health variable<textarea id="ci-h">9 8 8 6 5 5 3 2</textarea></label></div>
 <div class="out"><b id="ci-o">–</b><span id="ci-s"></span></div></div>
 
-<div class="tool" data-g="health" style="--c:var(--red)"><h3>Catastrophic health expenditure</h3><p class="d">Checks a household against the SDG 3.8.2 budget-share thresholds and the capacity-to-pay approach.</p>
+<div class="tool" data-g="health" style="--c:var(--red)"><h3>Catastrophic health expenditure</h3><p class="d">Checks a household against the SDG 3.8.2 budget-share thresholds and the capacity-to-pay approach. With a loaded file, it reports the share of all households.</p>
+<div class="colpick" id="cp-ch"></div>
 <div class="f"><label>Out-of-pocket health spending (₹/yr)<input id="ch-o" type="number" value="24000" step="any"></label><label>Total consumption spending (₹/yr)<input id="ch-t" type="number" value="180000" step="any"></label><label>Food spending (₹/yr)<input id="ch-f" type="number" value="85000" step="any"></label><label>Budget-share threshold<select id="ch-th"><option value="10" selected>10% of total</option><option value="25">25% of total</option></select></label></div>
 <div class="out"><b id="ch-a">–</b><span id="ch-as"></span><br><span id="ch-af"></span></div>
 <div class="out"><b id="ch-b">–</b><span>of non-food spending (capacity to pay, 40% threshold)</span><br><span id="ch-bf"></span></div></div>
 
 <div class="tool" data-g="survey" style="--c:var(--green)"><h3>Survey sample size</h3><p class="d">For estimating a proportion, with a design effect for cluster samples.</p>
+<div class="colpick" id="cp-ss"></div>
 <div class="f"><label>Confidence<select id="ss-z"><option value="1.645">90%</option><option value="1.96" selected>95%</option><option value="2.576">99%</option></select></label><label>Expected proportion (%)<input id="ss-p" type="number" value="50" step="any"></label><label>Margin of error (± %)<input id="ss-e" type="number" value="5" step="any"></label><label>Design effect<input id="ss-d" type="number" value="1.5" step="any"></label><label>Population size (optional)<input id="ss-n" type="number" placeholder="Leave blank if large" step="any"></label></div>
 <div class="out"><b id="ss-o">–</b><span id="ss-s"></span></div></div>
 
@@ -295,6 +301,7 @@ textarea:disabled{opacity:.45}
 <div class="out"><b id="th-m">–</b><span>mean log deviation (GE(0))</span></div></div>
 
 <div class="tool" data-g="public" style="--c:var(--green)"><h3>Tax buoyancy</h3><p class="d">How tax revenue responds to growth in GDP (or GSDP) between two years.</p>
+<div class="colpick" id="cp-tb"></div>
 <div class="f"><label>Tax revenue, year 1<input id="tb-t1" type="number" value="1200" step="any"></label><label>Tax revenue, year 2<input id="tb-t2" type="number" value="1380" step="any"></label><label>GDP, year 1<input id="tb-y1" type="number" value="20000" step="any"></label><label>GDP, year 2<input id="tb-y2" type="number" value="22000" step="any"></label></div>
 <div class="out"><b id="tb-o">–</b><span id="tb-s"></span></div></div>
 
@@ -1237,11 +1244,47 @@ const CP={gi:['Values from column'],fg:['Incomes from column'],th:['Values from 
 const drawCP=()=>{['gi','fg','th'].forEach(t=>{const el=$('cp-'+t),prev=[$('cpv-'+t)?.value,$('cpw-'+t)?.value];if(!TD.d){el.className='colpick';el.innerHTML='';return}el.className='colpick on';
 el.innerHTML=`<label>${CP[t][0]}<select id="cpv-${t}">${opts(prev[0],'Typed values below')}</select></label><label>Weights (optional)<select id="cpw-${t}">${opts(prev[1],'No weights')}</select></label><p class="cp-note">Pick a column to use your loaded data instead of the box below.</p>`});
 const el=$('cp-ci'),pr=[$('cpr-ci')?.value,$('cph-ci')?.value,$('cpw-ci')?.value];if(!TD.d){el.className='colpick';el.innerHTML=''}else{el.className='colpick on';el.innerHTML=`<label>Income column<select id="cpr-ci">${opts(pr[0],'Typed values')}</select></label><label>Health column<select id="cph-ci">${opts(pr[1],'Typed values')}</select></label><label>Weights (optional)<select id="cpw-ci">${opts(pr[2],'No weights')}</select></label><p class="cp-note">Pick both columns to use your loaded data.</p>`}
-document.querySelectorAll('.colpick select').forEach(x=>x.addEventListener('input',run))};
+drawCP2();document.querySelectorAll('.colpick select').forEach(x=>x.addEventListener('input',run))};
 const getCol=n=>{const j=TD.d.cols.indexOf(n);return TD.d.rows.map(r=>numv(r[j]??''))};
 const pick=t=>{const vc=$('cpv-'+t)?.value;$(t+'-v').disabled=!!(TD.d&&vc);if(TD.d&&vc){const x=getCol(vc),wc=$('cpw-'+t).value,w=wc?getCol(wc):null;const keep=x.map((v,i)=>isFinite(v)&&(!w||(isFinite(w[i])&&w[i]>0)));return {x:x.filter((v,i)=>keep[i]),w:w?w.filter((v,i)=>keep[i]):null,src:` from column ${vc}`}}return {x:nums($(t+'-v').value),w:null,src:''}};
 const pickCI=()=>{const a=$('cpr-ci')?.value,b=$('cph-ci')?.value;$('ci-r').disabled=$('ci-h').disabled=!!(TD.d&&a&&b);if(TD.d&&a&&b){const r=getCol(a),h=getCol(b),wc=$('cpw-ci').value,w=wc?getCol(wc):null;const keep=r.map((v,i)=>isFinite(v)&&isFinite(h[i])&&(!w||(isFinite(w[i])&&w[i]>0)));const f=arr=>arr.filter((v,i)=>keep[i]);return {r:f(r),h:f(h),w:w?f(w):null,src:` from columns ${a} and ${b}`}}return {r:nums($('ci-r').value),h:nums($('ci-h').value),w:null,src:''}};
-const tdLoad=(text,src)=>{try{const d=E.parse(text);if(!d.rows.length)throw new Error('No data rows found. Include a header row.');TD.d=d;TD.ty=E.types(d);const nc=numCols().length;if(!nc)throw new Error('No numeric columns found.');tdmsg(`Loaded ${d.rows.length.toLocaleString('en-IN')} rows from ${src}. ${nc} numeric column${nc>1?'s':''} are now available in the Gini, Theil, poverty and concentration index tools.`);drawCP();run()}catch(e){tdmsg(e.message,true)}};
+
+/* ---- more tools that read the loaded file ---- */
+const allOpts=(sel,none,list)=>`<option value="">${none}</option>`+list.map(c=>`<option value="${esc(c)}"${c===sel?' selected':''}>${esc(c)}</option>`).join('');
+const isYearC=c=>/^(year|yr|fy|time|time_index|period|quarter|round|wave)$|^(year|survey_year)_|_(year|period)$/i.test(c);
+const binCols=()=>TD.ty?TD.ty.filter(t=>t.numeric&&t.binary).map(t=>t.name):[];
+const pv2=id=>$(id)?.value||'';
+const drawCP2=()=>{const N=numCols(),yr=N.find(isYearC)||'';const on=el=>{el.className='colpick'+(TD.d?' on':'')};
+const keep=ids=>ids.map(pv2);
+if(!TD.d){['cp-se','cp-cg','cp-ch','cp-tb','cp-ss'].forEach(id=>{$(id).className='colpick';$(id).innerHTML=''});return}
+const hw=(id,p)=>`<label>If a year has several rows<select id="${id}"><option value="sum"${p!=='mean'?' selected':''}>Add them up</option><option value="mean"${p==='mean'?' selected':''}>Take the average</option></select></label>`;
+let p=keep(['cps-y','cps-v','cps-p','cps-h']);on($('cp-se'));$('cp-se').innerHTML=`<label>Year column<select id="cps-y">${allOpts(p[0]||yr,'Typed values below',N)}</select></label><label>Value column<select id="cps-v">${allOpts(p[1],'Choose',N)}</select></label><label>Price index (optional)<select id="cps-p">${allOpts(p[2],'None',N)}</select></label>${hw('cps-h',p[3])}<p class="cp-note">Pick a year and a value column to build the series from your file.</p>`;
+p=keep(['cpg-y','cpg-v','cpg-h']);on($('cp-cg'));$('cp-cg').innerHTML=`<label>Year column<select id="cpg-y">${allOpts(p[0]||yr,'Typed values',N)}</select></label><label>Value column<select id="cpg-v">${allOpts(p[1],'Choose',N)}</select></label>${hw('cpg-h',p[2])}<p class="cp-note">Uses the first and last year in the file.</p>`;
+p=keep(['cpc-o','cpc-t','cpc-f','cpc-w']);on($('cp-ch'));$('cp-ch').innerHTML=`<label>Health spending column<select id="cpc-o">${allOpts(p[0],'Typed values',N)}</select></label><label>Total consumption column<select id="cpc-t">${allOpts(p[1],'Typed values',N)}</select></label><label>Food spending (optional)<select id="cpc-f">${allOpts(p[2],'None',N)}</select></label><label>Weights (optional)<select id="cpc-w">${allOpts(p[3],'No weights',N)}</select></label><p class="cp-note">Pick the health and total columns to get the share of households with catastrophic spending. Both must cover the same period (both monthly or both yearly).</p>`;
+p=keep(['cpt-y','cpt-t','cpt-g','cpt-h']);on($('cp-tb'));$('cp-tb').innerHTML=`<label>Year column<select id="cpt-y">${allOpts(p[0]||yr,'Typed values',N)}</select></label><label>Tax revenue column<select id="cpt-t">${allOpts(p[1],'Choose',N)}</select></label><label>GDP column<select id="cpt-g">${allOpts(p[2],'Choose',N)}</select></label>${hw('cpt-h',p[3])}<p class="cp-note">With three or more years, buoyancy is also estimated by regression across all years.</p>`;
+const B=binCols();p=keep(['cpz-p']);on($('cp-ss'));$('cp-ss').innerHTML=`<label>Proportion from a 0/1 column<select id="cpz-p">${allOpts(p[0],'Typed value',B)}</select></label><p class="cp-note">Takes the expected proportion from your data.</p>`};
+const tdSer=(yc,vc,how,pc)=>{const y=getCol(yc),v=getCol(vc),pp=pc?getCol(pc):null;const m=new Map();y.forEach((t,i)=>{if(!isFinite(t)||!isFinite(v[i]))return;const o=m.get(t)||{s:0,n:0,ps:0,pn:0};o.s+=v[i];o.n++;if(pp&&isFinite(pp[i])){o.ps+=pp[i];o.pn++}m.set(t,o)});return [...m.keys()].sort((a,b)=>a-b).map(t=>{const o=m.get(t);return {t,v:how==='mean'?o.s/o.n:o.s,p:o.pn?o.ps/o.pn:NaN,n:o.n}})};
+const setDis=(ids,d)=>ids.forEach(id=>{if($(id))$(id).disabled=d});
+let TDX={};
+const tdPre=()=>{TDX={};if(!TD.d){setDis(['cg-a','cg-b','cg-n','ch-o','ch-t','ch-f','tb-t1','tb-t2','tb-y1','tb-y2','ss-p'],false);if($('se-v'))$('se-v').readOnly=false;return}
+/* series */const sy=pv2('cps-y'),sv=pv2('cps-v');if(sy&&sv&&sy!==sv){const S=tdSer(sy,sv,pv2('cps-h'),pv2('cps-p'));const hasP=pv2('cps-p')&&S.some(r=>isFinite(r.p));$('se-v').value=[[sy,sv].concat(hasP?[pv2('cps-p')]:[]).join('\t')].concat(S.map(r=>[r.t,+r.v.toPrecision(10)].concat(hasP?[isFinite(r.p)?+r.p.toPrecision(8):'']:[]).join('\t'))).join('\n');$('se-v').readOnly=true;TDX.se=S.length}else $('se-v').readOnly=false;
+/* cagr */const gy=pv2('cpg-y'),gv=pv2('cpg-v');if(gy&&gv&&gy!==gv){const S=tdSer(gy,gv,pv2('cpg-h'));if(S.length>=2){$('cg-a').value=+S[0].v.toPrecision(10);$('cg-b').value=+S[S.length-1].v.toPrecision(10);$('cg-n').value=S[S.length-1].t-S[0].t;TDX.cg=`${gv}, ${S[0].t} to ${S[S.length-1].t}`}setDis(['cg-a','cg-b','cg-n'],true)}else setDis(['cg-a','cg-b','cg-n'],false);
+/* buoyancy */const ty=pv2('cpt-y'),tt=pv2('cpt-t'),tg2=pv2('cpt-g');if(ty&&tt&&tg2){const T=tdSer(ty,tt,pv2('cpt-h')),G=new Map(tdSer(ty,tg2,pv2('cpt-h')).map(r=>[r.t,r.v]));const R=T.filter(r=>G.has(r.t)&&r.v>0&&G.get(r.t)>0).map(r=>({t:r.t,x:Math.log(G.get(r.t)),y:Math.log(r.v)}));
+ if(R.length>=2){const a=R[0],b=R[R.length-1];$('tb-t1').value=+Math.exp(a.y).toPrecision(10);$('tb-t2').value=+Math.exp(b.y).toPrecision(10);$('tb-y1').value=+Math.exp(a.x).toPrecision(10);$('tb-y2').value=+Math.exp(b.x).toPrecision(10);TDX.tb={from:a.t,to:b.t,n:R.length};if(R.length>=3){const mx=R.reduce((s,r)=>s+r.x,0)/R.length,my=R.reduce((s,r)=>s+r.y,0)/R.length;let sxy=0,sxx=0;R.forEach(r=>{sxy+=(r.x-mx)*(r.y-my);sxx+=(r.x-mx)**2});TDX.tb.reg=sxx>0?sxy/sxx:NaN}}setDis(['tb-t1','tb-t2','tb-y1','tb-y2'],true)}else setDis(['tb-t1','tb-t2','tb-y1','tb-y2'],false);
+/* sample size */const zp=pv2('cpz-p');if(zp){const x=getCol(zp).filter(isFinite);if(x.length){$('ss-p').value=+(x.reduce((a,b)=>a+b,0)/x.length*100).toFixed(1);TDX.ss=`${zp} (${x.length.toLocaleString('en-IN')} rows)`}$('ss-p').disabled=true}else $('ss-p').disabled=false;
+setDis(['ch-o','ch-t','ch-f'],!!(pv2('cpc-o')&&pv2('cpc-t')))};
+const tdNote=(tool,id,html)=>{const el=$(tool);if(!el)return;let n=el.querySelector('.cp-res');if(!html){if(n)n.remove();return}if(!n){n=document.createElement('p');n.className='cp-note cp-res';el.appendChild(n)}n.innerHTML=html};
+const tdPost=()=>{if(!TD.d)return;
+tdNote('cp-cg','',TDX.cg?`Computed from ${esc(TDX.cg)}.`:'');tdNote('cp-se','',TDX.se?`Built ${TDX.se} yearly values from your file (shown in the box below).`:'');
+tdNote('cp-ss','',TDX.ss?`Proportion taken from ${esc(TDX.ss)}.`:'');
+if(TDX.tb){const r=TDX.tb.reg;tdNote('cp-tb','',`Endpoints ${TDX.tb.from} and ${TDX.tb.to}.`+(isFinite(r)?` Regression of log tax on log GDP across all ${TDX.tb.n} years gives a buoyancy of <b>${fmt(r,2)}</b>.`:''))}else tdNote('cp-tb','','');
+/* CHE for every household */const co=pv2('cpc-o'),ct=pv2('cpc-t');if(co&&ct){const O=getCol(co),T=getCol(ct),F=pv2('cpc-f')?getCol(pv2('cpc-f')):null,W=pv2('cpc-w')?getCol(pv2('cpc-w')):null,th=+$('ch-th').value;let wn=0,wa=0,wbn=0,wb=0,n=0;
+ O.forEach((o,i)=>{const t=T[i],w=W?W[i]:1;if(!isFinite(o)||!(t>0)||!(w>0))return;n++;wn+=w;if(o/t*100>th)wa+=w;if(F&&isFinite(F[i])&&t-F[i]>0){wbn+=w;if(o/(t-F[i])*100>=40)wb+=w}});
+ if(n){$('ch-a').textContent=fmt(wa/wn*100,1)+'%';$('ch-as').textContent=`of ${n.toLocaleString('en-IN')} households spend more than ${th}% of their total consumption on health${W?' (weighted)':''}`;$('ch-af').innerHTML='';
+  if(F&&wbn){$('ch-b').textContent=fmt(wb/wbn*100,1)+'%';$('ch-bf').innerHTML=`of households spend at least 40% of non-food spending on health${W?' (weighted)':''}`}else{$('ch-b').textContent='–';$('ch-bf').innerHTML='Pick a food spending column for the capacity-to-pay measure.'}}
+ tdNote('cp-ch','',n?`Computed for ${n.toLocaleString('en-IN')} households in your file.`:'No rows with a positive total in the chosen columns.')}else tdNote('cp-ch','','');
+/* poverty line outside the data */const fv=pv2('cpv-fg');if(fv){const x=getCol(fv).filter(isFinite).sort((a,b)=>a-b),z=v('fg-z');if(x.length){const md=x[Math.floor(x.length/2)];const warn=z<=x[0]?`The poverty line (${fmt(z,0)}) is below every value in ${esc(fv)} (lowest ${fmt(x[0],0)}, median ${fmt(md,0)}), so nobody counts as poor. Set a line in the range of your data, for example 60% of the median: ${fmt(md*0.6,0)}.`:z>x[x.length-1]?`The poverty line is above every value in ${esc(fv)}, so everyone counts as poor (highest ${fmt(x[x.length-1],0)}).`:'';let el=$('cp-fg').querySelector('.cp-warn');if(!el){el=document.createElement('p');el.className='cp-warn';$('cp-fg').appendChild(el)}el.textContent=warn;el.hidden=!warn}}};
+const tdLoad=(text,src)=>{try{const d=E.parse(text);if(!d.rows.length)throw new Error('No data rows found. Include a header row.');TD.d=d;TD.ty=E.types(d);const nc=numCols().length;if(!nc)throw new Error('No numeric columns found.');drawCP();tg='data';drawT();run();const k=document.querySelectorAll('#tgrid .tool.tdc-ok').length;tdmsg(`Loaded ${d.rows.length.toLocaleString('en-IN')} rows from ${src} (${nc} numeric column${nc>1?'s':''}). Below are the ${k} tools that can use this file: pick your columns at the top of each tool. Click "All tools" to see the rest.`)}catch(e){tdmsg(e.message,true)}};
 $('td-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(/\.(xlsx?|dta|sav)$/i.test(f.name)){tdmsg('Save the file as CSV first (Excel: File → Save As → CSV), or use "Paste a table".',true);return}f.text().then(t=>tdLoad(t,f.name)).catch(()=>tdmsg('Could not read this file.',true))});
 $('td-pbtn').addEventListener('click',()=>{$('td-pastebox').hidden=!$('td-pastebox').hidden;if(!$('td-pastebox').hidden)$('td-paste').focus()});
 $('td-use').addEventListener('click',()=>{const t=$('td-paste').value.trim();if(!t){tdmsg('Paste a table first.',true);return}tdLoad(t,'pasted table')});
@@ -1261,6 +1304,7 @@ $('se-t').innerHTML=`<thead><tr><th>${esc(H[0]||'Period')}</th><th>${esc(H[1]||'
 
 const v=id=>parseFloat($(id).value);
 const run=()=>{
+tdPre();
 $('cg-o').textContent=fmt(K.cagr(v('cg-a'),v('cg-b'),v('cg-n')))+'%';
 const rv=K.real(v('rv-a'),v('rv-f'),v('rv-t'));
 $('rv-o').textContent=rs(rv);
@@ -1306,6 +1350,7 @@ $('gl-o').textContent=isFinite(gl)?fmt(gl,3):'–';
 const lt=$('lg-t').value,lp=K.logpct(v('lg-b'),lt);
 $('lg-o').textContent=isFinite(lp)?(lp>0?'+':'')+fmt(lp,1)+'%':'–';
 $('lg-s').textContent=lt==='d'?'exact effect of the dummy on the outcome: (e^b − 1) × 100':'approximate effect of a one-unit increase: 100 × b';
+tdPost();
 };
 document.querySelectorAll('#tools input,#tools textarea,#tools select').forEach(e=>e.addEventListener('input',run));
 run();
@@ -2074,8 +2119,8 @@ $('au-run').addEventListener('click',()=>{if(!AU.d)return;rmsg('Running…');$('
 /* tool filter */
 const TG={all:'All tools',growth:'Growth, prices and demand',ineq:'Inequality and poverty',health:'Health',public:'Public finance and climate',trade:'Trade',survey:'Surveys and regression'};
 let tg='all';
-const drawT=()=>{$('tfil').innerHTML=Object.entries(TG).map(([k,l])=>`<button type="button" id="tf-${k}" data-k="${k}" aria-pressed="${k===tg}">${l}</button>`).join('');
-const q=$('tq').value.trim().toLowerCase();document.querySelectorAll('#tgrid .tool').forEach(t=>t.hidden=!((tg==='all'||t.dataset.g===tg)&&(!q||t.querySelector('h3').textContent.toLowerCase().includes(q)||t.querySelector('.d').textContent.toLowerCase().includes(q))));
+const drawT=()=>{document.querySelectorAll('#tgrid .tool').forEach(t=>t.classList.toggle('tdc-ok',!!t.querySelector('.colpick')));$('tgrid').classList.toggle('td-on',!!TD.d);if(tg==='data'&&!TD.d)tg='all';$('tfil').innerHTML=(TD.d?[['data','Can use your data']]:[]).concat(Object.entries(TG)).map(([k,l])=>`<button type="button" id="tf-${k}" data-k="${k}" aria-pressed="${k===tg}">${l}</button>`).join('');
+const q=$('tq').value.trim().toLowerCase();document.querySelectorAll('#tgrid .tool').forEach(t=>t.hidden=!((tg==='all'||(tg==='data'?t.classList.contains('tdc-ok'):t.dataset.g===tg))&&(!q||t.querySelector('h3').textContent.toLowerCase().includes(q)||t.querySelector('.d').textContent.toLowerCase().includes(q))));
 $('tfil').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{tg=b.dataset.k;drawT()}))};
 drawT();
 $('tq').addEventListener('input',drawT);
