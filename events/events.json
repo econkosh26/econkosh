@@ -1,0 +1,558 @@
+{
+ "meta": {
+  "updated": "2026-12-13",
+  "updatedTime": "20:10 IST",
+  "checks": [
+   "Economics associations: IEA, TIES, ISLE, ISAE, IASSI, OEA and other state associations",
+   "Universities, IITs, IIMs and research institutes (ISI, DSE, IGIDR, CDS, IEG, MSE)",
+   "Calls for papers on INOMICS, conference alert sites and law-and-economics portals",
+   "Student fests and essay or paper competitions"
+  ]
+ },
+ "events": [
+  {
+   "id": "isb-nber-2026",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "International",
+   "title": "5th ISB–NBER Conference on Economic Policy and the Indian Economy",
+   "org": "Indian School of Business and NBER",
+   "state": "Telangana",
+   "city": "Hyderabad",
+   "mode": "In person",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Paper submission",
+     "Closed (17 Jun 2026)"
+    ],
+    [
+     "Conference",
+     "14–15 Dec 2026"
+    ]
+   ],
+   "themes": "AI, digitisation and financial markets; economic policy in India",
+   "note": "Paper submissions are closed; listed for those following the programme.",
+   "link": "https://www.nber.org/calls-papers-and-proposals/ai-digitization-and-financial-markets",
+   "src": "NBER call for papers",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "isle-67-bhu",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "67th Annual Conference of the Indian Society of Labour Economics",
+   "org": "Indian Society of Labour Economics with Department of Economics, BHU",
+   "state": "Uttar Pradesh",
+   "city": "Varanasi",
+   "mode": "In person",
+   "start": "2026-12-19",
+   "end": "2026-12-21",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Paper submission",
+     "Closed (31 Aug 2026)"
+    ],
+    [
+     "Registration",
+     "Closed (15 Oct 2026)"
+    ],
+    [
+     "Conference",
+     "19–21 Dec 2026"
+    ]
+   ],
+   "themes": "Labour, employment and the world of work; theme “Beyond Globalisation”",
+   "note": "Submissions and registration are closed; check the ISLE site for the programme.",
+   "link": "https://www.bhu.ac.in/Images/files/Preliminary%20Announcement(2).pdf",
+   "src": "BHU preliminary announcement",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ahd-8th-econ-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "International",
+   "title": "8th Annual Economics Conference",
+   "org": "Amrut Mody School of Management, Ahmedabad University",
+   "state": "Gujarat",
+   "city": "Ahmedabad",
+   "mode": "In person",
+   "start": "",
+   "end": "",
+   "deadline": "2026-12-15",
+   "dlabel": "Registration (accepted papers)",
+   "dates": [
+    [
+     "Submission",
+     "Closed (20 Oct 2026)"
+    ],
+    [
+     "Decisions",
+     "15 Nov 2026"
+    ],
+    [
+     "Registration by",
+     "15 Dec 2026"
+    ],
+    [
+     "Conference",
+     "2027, dates to be announced"
+    ]
+   ],
+   "themes": "All areas of economics, theoretical and empirical",
+   "note": "Fees (plus GST): PhD scholars ₹1,200, others ₹3,000 for participants registered in India.",
+   "link": "https://ahduni.edu.in/all-events/8th-annual-economics-conference/",
+   "src": "Ahmedabad University event page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rvu-iceb-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "International",
+   "title": "International Conference on Economics & Business 2027",
+   "org": "RV University",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "mode": "In person (online for international participants)",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "deadline": "2027-01-01",
+   "dlabel": "Final registration",
+   "dates": [
+    [
+     "Paper submission",
+     "Closed (22 Nov 2026)"
+    ],
+    [
+     "Decisions",
+     "14 Dec 2026"
+    ],
+    [
+     "Early-bird registration",
+     "25 Dec 2026"
+    ],
+    [
+     "Final registration",
+     "1 Jan 2027 (₹500 late fee)"
+    ],
+    [
+     "Pre-conference workshop",
+     "18 Jan 2027"
+    ],
+    [
+     "Conference",
+     "19–20 Jan 2027"
+    ]
+   ],
+   "themes": "Institutions, planetary health and regenerative ecosystems",
+   "note": "Presenter fees from ₹2,500 (PhD scholars) to ₹3,500 (faculty). Best Paper Award of ₹5,000 in each track.",
+   "link": "https://rvu.edu.in/events/international-conference-2027/",
+   "src": "RV University event page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ties-61-mysore",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "61st Annual Conference of The Indian Econometric Society (TIES)",
+   "org": "The Indian Econometric Society, hosted by University of Mysore",
+   "state": "Karnataka",
+   "city": "Mysuru",
+   "mode": "In person",
+   "start": "2027-01-21",
+   "end": "2027-01-23",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Paper submission",
+     "See the call for papers"
+    ],
+    [
+     "Conference",
+     "21–23 Jan 2027"
+    ]
+   ],
+   "themes": "Quantitative economics, theoretical and applied econometrics",
+   "note": "Hosted by the Department of Studies in Economics and Cooperation. Conference President: Prof. Ashima Goyal (IGIDR).",
+   "link": "http://www.tiesindia.net/downloads/2026/CALL%20FOR%20PAPERS%2061st%20TIES%202026.pdf",
+   "src": "TIES call for papers",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "jgu-acep-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "Annual Conference on Economics and Public Policy (ACEP) 2027",
+   "org": "Jindal School of Government and Public Policy, O.P. Jindal Global University",
+   "state": "Haryana",
+   "city": "Sonipat",
+   "mode": "In person only",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Extended abstract",
+     "Closed (10 Dec 2026)"
+    ],
+    [
+     "Conference",
+     "28–29 Jan 2027"
+    ]
+   ],
+   "themes": "Economics and public policy; early-career researchers and PhD candidates welcome",
+   "note": "Abstract submissions have closed.",
+   "link": "https://jgu.edu.in/jsgp/conferences/acep-2027/",
+   "src": "JGU conference page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "bits-acef-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "8th Annual Conference on Economics and Finance (ACEF 2027)",
+   "org": "Department of Economics and Finance, BITS Pilani Hyderabad Campus",
+   "state": "Telangana",
+   "city": "Hyderabad",
+   "mode": "In person",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Pre-conference workshop",
+     "28 Jan 2027"
+    ],
+    [
+     "Conference",
+     "28–30 Jan 2027"
+    ],
+    [
+     "Registration",
+     "Link opens after 15 Dec 2026 (accepted papers)"
+    ]
+   ],
+   "themes": "All areas of economics and finance",
+   "note": "Best Paper Awards, with a separate category for PhD scholars. Selected papers may be considered for Foreign Trade Review and Journal of Emerging Market Finance.",
+   "link": "https://www.bits-pilani.ac.in/hyderabad/acef2027/",
+   "src": "BITS Pilani conference site",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cdpp-mu-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "Annual Conference 2027: Law, Economics, Trade and Justice",
+   "org": "CDPP (Centre for Law, Economics and Society) with Economic Policy Center, Mahindra University",
+   "state": "Telangana",
+   "city": "Hyderabad",
+   "mode": "In person",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Abstracts",
+     "Closed (15 Sep 2026)"
+    ],
+    [
+     "Conference",
+     "5–6 Feb 2027 (one listing says 19–20 Feb)"
+    ]
+   ],
+   "themes": "Law and economics, trade, governance, access to justice",
+   "note": "Listings give different dates; confirm with the organisers.",
+   "link": "https://inomics.com/conference/annual-conference-2027-law-economics-trade-and-justice-1554373",
+   "src": "INOMICS listing",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "oea-59-berhampur",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "State",
+   "title": "59th Annual Conference of the Odisha Economic Association",
+   "org": "Odisha Economic Association with Berhampur University",
+   "state": "Odisha",
+   "city": "Berhampur",
+   "mode": "In person",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Conference",
+     "13–14 Feb 2027"
+    ],
+    [
+     "Call for papers",
+     "Details to be announced"
+    ]
+   ],
+   "themes": "Economics of Odisha and India",
+   "note": "The official circular is not online yet; dates are from the organising team. The 58th conference was held at KIIT, Bhubaneswar, in February 2026.",
+   "link": "",
+   "src": "Organising team",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cci-12-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "12th National Conference on Economics of Competition Law",
+   "org": "Competition Commission of India",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "mode": "In person",
+   "start": "",
+   "end": "",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Paper submission",
+     "Closed (extended to 31 Aug 2026)"
+    ],
+    [
+     "Conference",
+     "February/March 2027 (tentative)"
+    ]
+   ],
+   "themes": "Cartels, abuse of dominance, mergers, digital markets",
+   "note": "Selected papers receive an honorarium of ₹30,000 and a certificate.",
+   "link": "https://www.cci.gov.in/annual-national-economics-conferences/details/139",
+   "src": "CCI website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "icae3-christ-2027",
+   "type": "conference",
+   "formats": [
+    "paper",
+    "poster"
+   ],
+   "scope": "International",
+   "title": "International Conference on Advancing Economics (ICAE 3.0)",
+   "org": "School of Social Sciences, CHRIST (Deemed to be University)",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad (Delhi NCR campus)",
+   "mode": "In person",
+   "start": "2027-03-11",
+   "end": "2027-03-12",
+   "deadline": "2027-02-10",
+   "dlabel": "Conference registration",
+   "dates": [
+    [
+     "Abstracts",
+     "Closed (30 Nov 2026)"
+    ],
+    [
+     "Acceptance",
+     "15 Dec 2026"
+    ],
+    [
+     "Full paper",
+     "15 Jan 2027"
+    ],
+    [
+     "Registration by",
+     "10 Feb 2027"
+    ],
+    [
+     "Conference",
+     "11–12 Mar 2027"
+    ]
+   ],
+   "themes": "Emerging technologies and interdisciplinary pathways to sustainable and inclusive economies",
+   "note": "Poster presentations are accepted alongside papers.",
+   "link": "https://icae.christuniversity.in/",
+   "src": "ICAE 3.0 website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "bits-icaef-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "International",
+   "title": "3rd International Conference on Applied Economics and Finance (ICAEF 2027)",
+   "org": "Department of Economics and Finance, BITS Pilani, Pilani Campus",
+   "state": "Rajasthan",
+   "city": "Pilani",
+   "mode": "In person",
+   "start": "2027-03-19",
+   "end": "2027-03-20",
+   "deadline": "2027-02-05",
+   "dlabel": "Full paper submission",
+   "dates": [
+    [
+     "Full paper by",
+     "5 Feb 2027"
+    ],
+    [
+     "Acceptance",
+     "8 Feb 2027"
+    ],
+    [
+     "Confirm participation",
+     "10 Feb 2027"
+    ],
+    [
+     "Conference",
+     "19–20 Mar 2027"
+    ]
+   ],
+   "themes": "Applied economics and finance (four tracks)",
+   "note": "No registration fee; travel and stay at own cost. One Best Paper Award per track.",
+   "link": "https://www.bits-pilani.ac.in/?p=3102226",
+   "src": "BITS Pilani event page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dnlu-essay-2026",
+   "type": "competition",
+   "formats": [
+    "essay"
+   ],
+   "scope": "National",
+   "title": "National Essay Writing Competition 2.0 (Law and Economics)",
+   "org": "Centre for Law & Economics, DNLU Jabalpur, with Erudite Legal",
+   "state": "Madhya Pradesh",
+   "city": "Jabalpur",
+   "mode": "Online submission",
+   "start": "",
+   "end": "",
+   "deadline": "2026-12-31",
+   "dlabel": "Register and submit",
+   "dates": [
+    [
+     "Register and submit by",
+     "31 Dec 2026"
+    ],
+    [
+     "Results (tentative)",
+     "March 2027"
+    ]
+   ],
+   "themes": "Law and economics, regulation and growth",
+   "note": "Open to UG and PG students, research and PhD scholars, academicians and professionals. Prizes worth about ₹46,000 plus publication and internship.",
+   "link": "https://lawbhoomi.com/2nd-national-essay-writing-competition-2-0-2026-by-centre-for-law-economics-dnlu-jabalpur/",
+   "src": "LawBhoomi (listing)",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hieec-2027",
+   "type": "competition",
+   "formats": [
+    "essay"
+   ],
+   "scope": "International",
+   "title": "Harvard International Economics Essay Contest 2026–27",
+   "org": "Harvard Undergraduate Economics Association",
+   "state": "Online",
+   "city": "",
+   "mode": "Online",
+   "start": "",
+   "end": "",
+   "deadline": "2027-01-05",
+   "dlabel": "Essay submission",
+   "dates": [
+    [
+     "Submit by",
+     "5 Jan 2027, 11:59 pm US Eastern (morning of 6 Jan in India)"
+    ]
+   ],
+   "themes": "Economics essay for high-school students (grades 9–12)",
+   "note": "Open to school students in India; late entries are not accepted.",
+   "link": "https://www.thehuea.org/competitions/hieec",
+   "src": "HUEA website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iaes-bupa-2027",
+   "type": "competition",
+   "formats": [
+    "paper"
+   ],
+   "scope": "International",
+   "title": "IAES Best Undergraduate Paper Award (BUPA) 2027",
+   "org": "International Atlantic Economic Society",
+   "state": "Online",
+   "city": "",
+   "mode": "Finalists present in October 2027",
+   "start": "",
+   "end": "",
+   "deadline": "2027-06-16",
+   "dlabel": "Paper submission",
+   "dates": [
+    [
+     "Submit by email",
+     "16 Jun 2027"
+    ],
+    [
+     "Finals",
+     "October 2027"
+    ]
+   ],
+   "themes": "Undergraduate research in any field of economics",
+   "note": "Four finalists present their research orally.",
+   "link": "https://www.iaes.org/bupa-apply/",
+   "src": "IAES website",
+   "official": true,
+   "added": "2026-12-13"
+  }
+ ]
+}

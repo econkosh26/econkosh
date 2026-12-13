@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://econkosh.pages.dev/sitemap.xml

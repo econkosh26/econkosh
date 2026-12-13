@@ -1,0 +1,703 @@
+{
+ "meta": {
+  "updated": "2026-12-13",
+  "updatedTime": "19:45 IST",
+  "checks": [
+   "University and college recruitment pages",
+   "IIT, IIM and NIT faculty and PhD pages",
+   "Internships: RBI, NITI Aayog, ministries, CCI, think tanks and private firms",
+   "UGC NET, CUET, JAM, ISI, UPSC calendars",
+   "Think tanks: NCAER, NIPFP, ICRIER, IGIDR, CDS, ISEC",
+   "Job portals (FacultyPlus, FreeJobAlert and others), confirmed against official notices where possible"
+  ]
+ },
+ "notices": [
+  {
+   "id": "iitd-ap2-2026",
+   "type": "faculty",
+   "title": "Assistant Professor (Grade I and II), Economics",
+   "org": "IIT Delhi",
+   "unit": "Department of Humanities and Social Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "2026-12-31",
+   "status": "open",
+   "dates": [
+    [
+     "Advertisement",
+     "16 Nov 2026"
+    ],
+    [
+     "Apply online by",
+     "31 Dec 2026, 11:59 PM"
+    ]
+   ],
+   "note": "Rolling Advertisement IITD/2026/AP-2. Economics areas listed: macroeconomics, econometrics, game theory, public and urban economics.",
+   "link": "https://home.iitd.ac.in/jobs-iitd/uploads/Rollling%20Advt.%20IITD%202026-%20AP-2_w.e.f.%2016.11.2026.pdf",
+   "src": "IIT Delhi advertisement (via FacultyPlus)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iitd-prof2-2026",
+   "type": "faculty",
+   "title": "Associate Professor, Economics",
+   "org": "IIT Delhi",
+   "unit": "Department of Humanities and Social Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "2026-12-31",
+   "status": "open",
+   "dates": [
+    [
+     "Advertisement",
+     "16 Nov 2026"
+    ],
+    [
+     "Apply online by",
+     "31 Dec 2026, 11:59 PM"
+    ]
+   ],
+   "note": "Rolling Advertisement IITD/2026/PROF-2. Humanities and Social Sciences is hiring Associate Professors in Economics only (not Professors). PhD plus 6 years' experience.",
+   "link": "https://home.iitd.ac.in/jobs-iitd/index.php",
+   "src": "IIT Delhi jobs portal",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iitdh-rolling-2026",
+   "type": "faculty",
+   "title": "Assistant, Associate and Full Professor (rolling)",
+   "org": "IIT Dharwad",
+   "unit": "Humanities, Economics, Arts and Rural Technologies (HEART)",
+   "inst": "IIT / IIM / NIT",
+   "state": "Karnataka",
+   "city": "Dharwad",
+   "last": "2026-12-31",
+   "status": "open",
+   "dates": [
+    [
+     "Apply by",
+     "31 Dec 2026, 11:59 PM"
+    ]
+   ],
+   "note": "Rolling faculty advertisement covering all departments; HEART invites all areas, including Economics.",
+   "link": "https://www.iitdh.ac.in/faculty-recruitment",
+   "src": "IIT Dharwad recruitment page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iitkgp-rolling-2026",
+   "type": "faculty",
+   "title": "Faculty positions (rolling), Humanities and Social Sciences",
+   "org": "IIT Kharagpur",
+   "unit": "Department of Humanities and Social Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "West Bengal",
+   "city": "Kharagpur",
+   "last": "2026-12-31",
+   "status": "open",
+   "dates": [
+    [
+     "Apply by",
+     "31 Dec 2026"
+    ]
+   ],
+   "note": "Rolling Advertisement 2026 for Assistant, Associate and Full Professor. Check the department's listed areas for Economics before applying.",
+   "link": "https://www.facultyplus.com/rolling-advertisement-2026-for-various-faculty-positions-at-iit-kharagpur-west-bengal/",
+   "src": "FacultyPlus (job portal)",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iitk-eco-rolling",
+   "type": "faculty",
+   "title": "Assistant, Associate and Full Professor (rolling)",
+   "org": "IIT Kanpur",
+   "unit": "Department of Economic Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Deadline",
+     "Rolling, no fixed date"
+    ]
+   ],
+   "note": "Economic Sciences recruits through the institute's rolling advertisement; applications are accepted throughout the year.",
+   "link": "https://iitk.ac.in/dofa/rolling-advertisement",
+   "src": "IIT Kanpur Economic Sciences",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "amu-malappuram-econ-2026",
+   "type": "faculty",
+   "title": "Assistant Professor (Contractual), Economics",
+   "org": "Aligarh Muslim University, Malappuram Centre",
+   "unit": "Department of Law (Economics post)",
+   "inst": "Central University",
+   "state": "Kerala",
+   "city": "Malappuram",
+   "last": "2026-12-19",
+   "status": "open",
+   "dates": [
+    [
+     "Re-advertisement",
+     "9 Dec 2026"
+    ],
+    [
+     "Apply online by",
+     "19 Dec 2026, 11:59 PM"
+    ],
+    [
+     "Hard copy by",
+     "28 Dec 2026, 4 PM"
+    ],
+    [
+     "Interview",
+     "6 Jan 2027, 11 AM"
+    ]
+   ],
+   "note": "Local Re-Advertisement No. 04/F/LAW/26. One post, contractual until the end of 2026-27. Master's with 55% plus NET/SET, or PhD as per UGC rules.",
+   "link": "https://api.amu.ac.in/storage/file/8011/notice-and-circular/1796803832.pdf",
+   "src": "AMU notification (via FreeJobAlert)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mrsc-malout-assocprof-2026",
+   "type": "faculty",
+   "title": "Associate Professor, Economics (1 post, regular)",
+   "org": "Maharaja Ranjit Singh College, Malout",
+   "unit": "Affiliated to Panjab University",
+   "inst": "College",
+   "state": "Punjab",
+   "city": "Malout",
+   "last": "2027-01-10",
+   "status": "open",
+   "dates": [
+    [
+     "Advertisement (corrigendum)",
+     "12 Dec 2026"
+    ],
+    [
+     "Apply online by",
+     "10 Jan 2027"
+    ]
+   ],
+   "note": "Panjab University faculty portal, Advertisement No. 462 (corrigendum to CL26062174 of 14 Nov 2026). Posts in English, Economics, History, Punjabi, Sociology, Management and Computer Applications.",
+   "link": "https://facultyjobs.puchd.ac.in/",
+   "src": "Panjab University recruitment portal",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ncaer-iepfa-ra-2026",
+   "type": "research",
+   "title": "Research Associate, IEPFA Chair Unit",
+   "org": "NCAER",
+   "unit": "Investor education and financial literacy",
+   "inst": "Research institute",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "2026-12-15",
+   "status": "open",
+   "dates": [
+    [
+     "Apply by",
+     "15 Dec 2026"
+    ]
+   ],
+   "note": "The unit works on investor education, investor protection and financial literacy in India.",
+   "link": "https://katcheri.in/research-associate-ncaer-iepfa-chair-unit-december-2026/",
+   "src": "Katcheri (job listing); confirm on ncaer.org",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ncaer-che-ra-2026",
+   "type": "research",
+   "title": "Research Associate, Centre for Health Economics",
+   "org": "NCAER",
+   "unit": "Centre for Health Economics",
+   "inst": "Research institute",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "open",
+   "dates": [
+    [
+     "Posted",
+     "11 Dec 2026"
+    ],
+    [
+     "Deadline",
+     "Not stated; apply early"
+    ]
+   ],
+   "note": "Initial appointment for three years, renewable; salary as per market and experience.",
+   "link": "https://freehire.me/jobs/research-associate-center-for-health-economics-national-council-of-applied-economic-research-ncaer-x5d4i7ns",
+   "src": "Freehire (job listing); confirm on ncaer.org",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "niti-yp-rolling",
+   "type": "govt",
+   "title": "Young Professional and Consultant (registration open)",
+   "org": "NITI Aayog",
+   "unit": "Work for Viksit Bharat portal",
+   "inst": "Government",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Deadline",
+     "Rolling registration"
+    ]
+   ],
+   "note": "Contract roles in policy research and data analysis. Young Professionals need a relevant Master's degree, at least one year of experience and must be under 32.",
+   "link": "https://workforbharat.niti.gov.in/join-niti-aayog/",
+   "src": "NITI Aayog portal",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iimb-phd-econ-2027",
+   "type": "phd",
+   "title": "PhD in Economics (2027 batch)",
+   "org": "IIM Bangalore",
+   "unit": "Economics Area",
+   "inst": "IIT / IIM / NIT",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "last": "2027-01-25",
+   "status": "open",
+   "dates": [
+    [
+     "Applications opened",
+     "10 Jul 2026"
+    ],
+    [
+     "Apply by",
+     "25 Jan 2027, 5 PM"
+    ],
+    [
+     "Offers (tentative)",
+     "20 Mar 2027"
+    ]
+   ],
+   "note": "Five-year full-time PhD. All eligible Economics applicants take the Area Test before shortlisting, followed by a technical interview.",
+   "link": "https://www.iimb.ac.in/sites/default/files/inline-files/PhD-Overall-Admission-Process-2027.pdf",
+   "src": "IIM Bangalore admission document",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "nitp-phd-jan2027",
+   "type": "phd",
+   "title": "PhD, Humanities and Social Sciences (Development Economics), January 2027",
+   "org": "NIT Patna",
+   "unit": "Department of Humanities and Social Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "Bihar",
+   "city": "Patna",
+   "last": "2026-12-28",
+   "status": "open",
+   "dates": [
+    [
+     "Apply online by",
+     "28 Dec 2026, 5 PM"
+    ],
+    [
+     "Screening test",
+     "5 Jan 2027"
+    ],
+    [
+     "Interview",
+     "6–7 Jan 2027"
+    ]
+   ],
+   "note": "Even semester (Jan–June 2027). HSS lists Development Economics among its specialisations, with 1 vacant seat; GATE/NET in Economics or Management accepted.",
+   "link": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1795607074160-3dc7d4b41ab19dd8.pdf",
+   "src": "NIT Patna admission notice",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ugcnet-dec2026-econ",
+   "type": "exam",
+   "title": "UGC NET December 2026: Economics paper",
+   "org": "National Testing Agency",
+   "unit": "Subject code 01 (Economics and allied)",
+   "inst": "Exam body",
+   "state": "All India",
+   "city": "",
+   "last": "2026-12-21",
+   "status": "exam",
+   "dates": [
+    [
+     "Admit cards",
+     "Released 8 Dec 2026"
+    ],
+    [
+     "Economics exam",
+     "21 Dec 2026, shift 1 (9 AM–12 PM)"
+    ]
+   ],
+   "note": "Qualifies for Assistant Professor, JRF and PhD admission. Check your own admit card for your shift and centre.",
+   "link": "https://ugcnet.nta.nic.in/",
+   "src": "NTA schedule (via news reports)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "jam-2027-en",
+   "type": "pg",
+   "title": "IIT JAM 2027: Economics (EN) paper",
+   "org": "IIT Kharagpur (organising institute)",
+   "unit": "Admission to M.Sc. Economics and other programmes at IITs",
+   "inst": "Exam body",
+   "state": "All India",
+   "city": "",
+   "last": "2027-02-14",
+   "status": "exam",
+   "dates": [
+    [
+     "Registration",
+     "Closed (Oct 2026)"
+    ],
+    [
+     "Exam",
+     "14 Feb 2027, 2:30–5:30 PM"
+    ],
+    [
+     "Result",
+     "18 Mar 2027"
+    ]
+   ],
+   "note": "Registration is over; this entry tracks the exam and result for those who applied.",
+   "link": "https://jam.iitkgp.ac.in/",
+   "src": "JAM 2027 official site",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cuetpg-2027",
+   "type": "pg",
+   "title": "CUET (PG) 2027: M.A./M.Sc. Economics admissions",
+   "org": "National Testing Agency",
+   "unit": "Central and participating universities",
+   "inst": "Exam body",
+   "state": "All India",
+   "city": "",
+   "last": "",
+   "status": "upcoming",
+   "dates": [
+    [
+     "Registration",
+     "Expected December 2026 (not yet announced)"
+    ],
+    [
+     "Exam window",
+     "1–5, 8, 12–20, 24–25 Mar 2027 (tentative)"
+    ]
+   ],
+   "note": "Used by DU, JNU, BHU, central universities and many others for Master's admissions. Watch the NTA site for the information bulletin.",
+   "link": "https://exams.nta.nic.in/cuet-pg/",
+   "src": "NTA tentative calendar (via news reports)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cuetug-2027",
+   "type": "ug",
+   "title": "CUET (UG) 2027: B.A./B.Sc. Economics admissions",
+   "org": "National Testing Agency",
+   "unit": "Central and participating universities",
+   "inst": "Exam body",
+   "state": "All India",
+   "city": "",
+   "last": "",
+   "status": "upcoming",
+   "dates": [
+    [
+     "Registration",
+     "Expected January 2027 (not yet announced)"
+    ],
+    [
+     "Exam",
+     "Expected May 2027"
+    ]
+   ],
+   "note": "NTA has not announced dates yet; the 2026 cycle opened on 3 January 2026.",
+   "link": "https://cuet.nta.nic.in/",
+   "src": "NTA (no 2027 notice yet)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "isi-msqe-2027",
+   "type": "pg",
+   "title": "ISI Admission 2027: M.S. (Quantitative Economics)",
+   "org": "Indian Statistical Institute",
+   "unit": "Delhi and Kolkata",
+   "inst": "Research institute",
+   "state": "All India",
+   "city": "Kolkata / Delhi",
+   "last": "",
+   "status": "upcoming",
+   "dates": [
+    [
+     "Applications",
+     "Expected February 2027 (2026 cycle opened 12 Feb)"
+    ],
+    [
+     "Test",
+     "Expected May 2027"
+    ]
+   ],
+   "note": "Dates for 2027 are not out yet. The 2026 test was held on 10 May 2026.",
+   "link": "https://admission.isical.ac.in/",
+   "src": "ISI admission portal",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "upsc-iesiss-2027",
+   "type": "govt",
+   "title": "UPSC Indian Economic Service / Indian Statistical Service 2027",
+   "org": "UPSC",
+   "unit": "I.E.S./I.S.S. Examination",
+   "inst": "Government",
+   "state": "All India",
+   "city": "",
+   "last": "2027-03-02",
+   "status": "upcoming",
+   "dates": [
+    [
+     "Notification",
+     "10 Feb 2027"
+    ],
+    [
+     "Apply by",
+     "2 Mar 2027"
+    ],
+    [
+     "Exam starts",
+     "18 Jun 2027"
+    ]
+   ],
+   "note": "Dates from the UPSC Annual Calendar 2027. IES needs a postgraduate degree in Economics, Applied, Business Economics or Econometrics.",
+   "link": "https://upsc.gov.in/examination-calendar",
+   "src": "UPSC Annual Calendar 2027",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mse-phd-dec2026",
+   "type": "phd",
+   "title": "PhD in Economics (December 2026–January 2027 session)",
+   "org": "Madras School of Economics",
+   "unit": "Full-time and part-time PhD",
+   "inst": "Research institute",
+   "state": "Tamil Nadu",
+   "city": "Chennai",
+   "last": "2026-11-11",
+   "status": "open",
+   "dates": [
+    [
+     "Apply by",
+     "11 Nov 2026"
+    ],
+    [
+     "Test and interview",
+     "1 Dec 2026"
+    ]
+   ],
+   "note": "Closed. Listed for reference; MSE runs two PhD cycles a year.",
+   "link": "https://mse.ac.in/phd-admission/",
+   "src": "MSE website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mgcub-itep-2026",
+   "type": "faculty",
+   "title": "Assistant Professor (Economics) and part-time faculty, walk-in",
+   "org": "Mahatma Gandhi Central University, Bihar",
+   "unit": "ITEP programme",
+   "inst": "Central University",
+   "state": "Bihar",
+   "city": "Motihari",
+   "last": "2026-12-09",
+   "status": "open",
+   "dates": [
+    [
+     "Send application by",
+     "9 Dec 2026"
+    ],
+    [
+     "Walk-in interview",
+     "10 Dec 2026"
+    ]
+   ],
+   "note": "Closed. Advertisement ITEP/01/2026; Assistant Professor at ₹57,700 consolidated per month.",
+   "link": "https://indiangovtjobs.co.in/mgcub-assistant-professor-economics-recruitment-2026/",
+   "src": "IndianGovtJobs (job portal)",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rbi-summer-2027",
+   "type": "intern",
+   "title": "Summer Placement (internship) 2027",
+   "org": "Reserve Bank of India",
+   "unit": "RBI offices across India",
+   "inst": "Government",
+   "state": "All India",
+   "city": "",
+   "last": "2026-12-15",
+   "status": "open",
+   "dates": [
+    [
+     "Apply online",
+     "15 Oct – 15 Dec 2026"
+    ],
+    [
+     "Interviews",
+     "January–February 2027"
+    ],
+    [
+     "Selection",
+     "February–March 2027"
+    ],
+    [
+     "Internship",
+     "April–July 2027, up to 3 months"
+    ]
+   ],
+   "note": "For students in the penultimate year of PG or integrated courses in economics, finance, management, law and related fields. No application fee; the stipend is reported as ₹25,000 a month.",
+   "link": "https://opportunities.rbi.org.in/scripts/summer.aspx",
+   "src": "RBI opportunities portal (stipend from news listings)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "niti-internship",
+   "type": "intern",
+   "title": "NITI Internship Scheme",
+   "org": "NITI Aayog",
+   "unit": "Verticals and divisions of NITI Aayog",
+   "inst": "Government",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Application window",
+     "1–10 of every month"
+    ],
+    [
+     "When to apply",
+     "2 to 6 months before the month you want to start"
+    ],
+    [
+     "Duration",
+     "6 weeks to 6 months"
+    ]
+   ],
+   "note": "Open to undergraduate and postgraduate students and research scholars. Unpaid, with a certificate on completion; areas include economics, finance and rural development.",
+   "link": "https://www.niti.gov.in/internship",
+   "src": "NITI Aayog website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cci-internship",
+   "type": "intern",
+   "title": "Internship Programme (monthly batches)",
+   "org": "Competition Commission of India",
+   "unit": "Economics, law, management and finance students",
+   "inst": "Government",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Apply by",
+     "1st of the month before your batch (e.g. 1 Jan 2027 for February)"
+    ],
+    [
+     "Stipend",
+     "₹15,000 a month (reported)"
+    ]
+   ],
+   "note": "Applications are accepted all year for monthly batches.",
+   "link": "https://campusreality.in/notification/cci-internship-programme-2026-27-new-delhi/",
+   "src": "Campus Reality (listing); confirm on cci.gov.in",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dea-internship",
+   "type": "intern",
+   "title": "Internship Scheme of the Department of Economic Affairs",
+   "org": "Ministry of Finance, Department of Economic Affairs",
+   "unit": "Attached to a Joint Secretary, Director or the Chief Economic Adviser's office",
+   "inst": "Government",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Who",
+     "PG and PhD students in economics, finance, law or management"
+    ],
+    [
+     "How",
+     "As announced by DEA; 2026 applications were reported to be by email"
+    ]
+   ],
+   "note": "Interns work on macroeconomic policy research. The internship is not a job offer.",
+   "link": "https://www.myscheme.gov.in/schemes/is-dea",
+   "src": "myScheme (Government of India)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "internshala-econ-policy",
+   "type": "intern",
+   "title": "Economics and policy research internships (private firms, NGOs, start-ups)",
+   "org": "Internshala listings",
+   "unit": "Short, often remote internships",
+   "inst": "Private company",
+   "state": "All India",
+   "city": "",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Deadline",
+     "Varies by listing"
+    ]
+   ],
+   "note": "A live list of internships posted by private companies and organisations. Quality varies: check each employer and avoid any that ask for a fee.",
+   "link": "https://internshala.com/internships/political-economics-policy-research-internship/",
+   "src": "Internshala (listing site)",
+   "official": false,
+   "added": "2026-12-13"
+  }
+ ]
+}
