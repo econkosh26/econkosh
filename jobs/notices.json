@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-13",
-  "updatedTime": "22:59 IST",
+  "updatedTime": "23:09 IST",
   "checks": [
    "University and college recruitment pages",
    "IIT, IIM and NIT faculty and PhD pages",
@@ -816,6 +816,114 @@
    "note": "Open to undergraduate and graduate students; apply through the form on the CSEP internships page. Only shortlisted candidates are contacted; the page does not state a stipend.",
    "link": "https://csep.org/internships/",
    "src": "CSEP website",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iimb-ug-econ-faculty-2026",
+   "type": "faculty",
+   "title": "Assistant, Associate and Full Professor, Economics (UG campus)",
+   "org": "IIM Bangalore",
+   "unit": "Dorabji Tata School of Undergraduate Studies",
+   "inst": "IIT / IIM / NIT",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "last": "2026-12-15",
+   "status": "open",
+   "dates": [
+    [
+     "Apply by",
+     "15 Dec 2026"
+    ]
+   ],
+   "note": "Permanent or tenure-track posts in Microeconomic Theory, Applied Microeconomics and Macroeconomics/Monetary Economics. Apply by email to facultyapplication@iimb.ac.in with the field named in the subject line.",
+   "link": "https://aeaweb.org/joe/listing.php?JOE_ID=111478400",
+   "src": "AEA Job Openings for Economists (JOE) listing",
+   "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "igidr-ap-rolling-2026",
+   "type": "faculty",
+   "title": "Assistant Professor (rolling advertisement)",
+   "org": "Indira Gandhi Institute of Development Research (IGIDR)",
+   "unit": "Economics and development research",
+   "inst": "Research institute",
+   "state": "Maharashtra",
+   "city": "Mumbai",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Advertisement",
+     "12 May 2026 (Advt No. IGIDR/Faculty/2026/02)"
+    ],
+    [
+     "Deadline",
+     "Rolling; a job portal reports monthly screening"
+    ]
+   ],
+   "note": "IGIDR's rolling faculty advertisement; a job portal lists areas such as macroeconomics, development economics and econometrics. Check the official PDF for areas and eligibility before applying online.",
+   "link": "http://www.igidr.ac.in/wp-content/uploads/2026/05/Rolling-Advertisement_Assistant-Professor-IGIDR_2026-12052026.pdf",
+   "src": "IGIDR advertisement PDF (details via MySarkariNaukri)",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iitkgp-phd-rolling",
+   "type": "phd",
+   "title": "PhD admission (rolling, all year), incl. Humanities and Social Sciences",
+   "org": "IIT Kharagpur",
+   "unit": "Department of Humanities and Social Sciences",
+   "inst": "IIT / IIM / NIT",
+   "state": "West Bengal",
+   "city": "Kharagpur",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Apply",
+     "Throughout the year (online)"
+    ],
+    [
+     "Processing",
+     "At least quarterly by each department"
+    ]
+   ],
+   "note": "Rolling admission covers all disciplines, including Humanities & Social Sciences; confirm Economics supervision with the department. Application fee ₹1,000 (₹500 for SC, ST, PwD and women).",
+   "link": "https://www.iitkgp.ac.in/rolling-phd-admission",
+   "src": "IIT Kharagpur rolling PhD admission page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rbi-research-intern-jul2027",
+   "type": "intern",
+   "title": "Research Internship (July 2027 batch)",
+   "org": "Reserve Bank of India",
+   "unit": "DEPR, DSIM and other research departments",
+   "inst": "Government",
+   "state": "All India",
+   "city": "Mumbai",
+   "last": "2027-05-31",
+   "status": "upcoming",
+   "dates": [
+    [
+     "Application window",
+     "January–May 2027 (first five months of the preceding half-year)"
+    ],
+    [
+     "Internship starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Duration",
+     "6 months, extendable (up to 2 years)"
+    ]
+   ],
+   "note": "For postgraduates in economics, statistics, finance or econometrics (and MBA finance); stipend ₹45,000 a month. The January 2027 batch window (July–November 2026) has closed.",
+   "link": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3496",
+   "src": "RBI research internship scheme page",
    "official": true,
    "added": "2026-12-13"
   }
