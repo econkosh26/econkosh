@@ -1,14 +1,15 @@
 {
  "meta": {
-  "updated": "2026-12-13",
-  "updatedTime": "23:09 IST",
+  "updated": "2026-12-14",
+  "updatedTime": "03:45 IST",
   "checks": [
    "University and college recruitment pages",
    "IIT, IIM and NIT faculty and PhD pages",
    "Internships: RBI, NITI Aayog, ministries, CCI, think tanks and private firms",
    "UGC NET, CUET, JAM, ISI, UPSC calendars",
    "Think tanks: NCAER, NIPFP, ICRIER, IGIDR, CDS, ISEC",
-   "Job portals (FacultyPlus, FreeJobAlert and others), confirmed against official notices where possible"
+   "Job portals (FacultyPlus, FreeJobAlert and others), confirmed against official notices where possible",
+   "Manual recheck on 14 Dec 2026: every notice compared with its official page where one exists"
   ]
  },
  "notices": [
@@ -107,9 +108,9 @@
     ]
    ],
    "note": "Rolling Advertisement 2026 for Assistant, Associate and Full Professor. Check the department's listed areas for Economics before applying.",
-   "link": "https://www.facultyplus.com/rolling-advertisement-2026-for-various-faculty-positions-at-iit-kharagpur-west-bengal/",
-   "src": "FacultyPlus (job portal)",
-   "official": false,
+   "link": "https://erp.iitkgp.ac.in/Jobs/auth/facapps.htm",
+   "src": "IIT Kharagpur faculty application portal",
+   "official": true,
    "added": "2026-12-13"
   },
   {
@@ -353,7 +354,7 @@
      "21 Dec 2026, shift 1 (9 AM–12 PM)"
     ]
    ],
-   "note": "Qualifies for Assistant Professor, JRF and PhD admission. Check your own admit card for your shift and centre.",
+   "note": "Economics (code 001) is on 21 Dec 2026, shift 1, the last day of the December session. Qualifies for Assistant Professor, JRF and PhD admission; check your own admit card for centre and time.",
    "link": "https://ugcnet.nta.nic.in/",
    "src": "NTA schedule (via news reports)",
    "official": true,
@@ -558,7 +559,7 @@
      "April–July 2027, up to 3 months"
     ]
    ],
-   "note": "For students in the penultimate year of PG or integrated courses in economics, finance, management, law and related fields. No application fee; the stipend is reported as ₹25,000 a month.",
+   "note": "For Indian students in the penultimate year of PG or integrated five-year courses in economics, econometrics, statistics, finance, banking, commerce, management or law. Stipend ₹25,000 a month; no application fee.",
    "link": "https://opportunities.rbi.org.in/scripts/summer.aspx",
    "src": "RBI opportunities portal (stipend from news listings)",
    "official": true,
@@ -612,14 +613,14 @@
      "1st of the month before your batch (e.g. 1 Jan 2027 for February)"
     ],
     [
-     "Stipend",
-     "₹15,000 a month (reported)"
+     "Honorarium",
+     "₹15,000 a month"
     ]
    ],
-   "note": "Applications are accepted all year for monthly batches.",
-   "link": "https://campusreality.in/notification/cci-internship-programme-2026-27-new-delhi/",
-   "src": "Campus Reality (listing); confirm on cci.gov.in",
-   "official": false,
+   "note": "Monthly batches for students of economics, law, management and finance; apply online on the CCI website only, with an institutional recommendation and statement of purpose.",
+   "link": "https://cci.gov.in/internship",
+   "src": "CCI internship page",
+   "official": true,
    "added": "2026-12-13"
   },
   {
@@ -640,10 +641,14 @@
     ],
     [
      "How",
-     "As announced by DEA; 2026 applications were reported to be by email"
+     "Apply online through the Jan Samarth portal (linked from myScheme)"
+    ],
+    [
+     "Duration",
+     "3 to 6 months"
     ]
    ],
-   "note": "Interns work on macroeconomic policy research. The internship is not a job offer.",
+   "note": "Up to 15 paid interns, plus up to 10 unpaid interns from the next-ranked applicants. Needs an institutional recommendation letter.",
    "link": "https://www.myscheme.gov.in/schemes/is-dea",
    "src": "myScheme (Government of India)",
    "official": true,
