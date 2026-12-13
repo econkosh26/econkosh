@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-13",
-  "updatedTime": "20:10 IST",
+  "updated": "2026-12-14",
+  "updatedTime": "03:45 IST",
   "checks": [
    "Economics associations: IEA, TIES, ISLE, ISAE, IASSI, OEA and other state associations",
    "Universities, IITs, IIMs and research institutes (ISI, DSE, IGIDR, CDS, IEG, MSE)",
@@ -36,12 +36,21 @@
      "14–15 Dec 2026"
     ]
    ],
-   "themes": "AI, digitisation and financial markets; economic policy in India",
    "note": "Paper submissions are closed; listed for those following the programme.",
    "link": "https://www.nber.org/calls-papers-and-proposals/ai-digitization-and-financial-markets",
    "src": "NBER call for papers",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "AI, Digitization, and Financial Markets",
+   "subthemes": [
+    "Household finance and financial inclusion",
+    "Financial intermediation and markets, including algorithmic credit, asset pricing and risk assessment",
+    "Productivity, firms and technology adoption",
+    "Labour markets and organisational change",
+    "Platforms, competition and economic outcomes"
+   ],
+   "areas": "",
+   "sublabel": "Priority topics"
   },
   {
    "id": "isle-67-bhu",
@@ -73,12 +82,19 @@
      "19–21 Dec 2026"
     ]
    ],
-   "themes": "Labour, employment and the world of work; theme “Beyond Globalisation”",
    "note": "Submissions and registration are closed; check the ISLE site for the programme.",
    "link": "https://www.bhu.ac.in/Images/files/Preliminary%20Announcement(2).pdf",
    "src": "BHU preliminary announcement",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [
+    "Beyond Globalisation: Work and Employment in a Changing World",
+    "Shifting Dynamics in Work and Employment Relations",
+    "Revisiting Informal Sector: Nature, Measurement and Emerging Perspectives"
+   ],
+   "areas": "",
+   "sublabel": "Conference themes"
   },
   {
    "id": "ahd-8th-econ-2027",
@@ -114,12 +130,14 @@
      "2027, dates to be announced"
     ]
    ],
-   "themes": "All areas of economics, theoretical and empirical",
    "note": "Fees (plus GST): PhD scholars ₹1,200, others ₹3,000 for participants registered in India.",
    "link": "https://ahduni.edu.in/all-events/8th-annual-economics-conference/",
    "src": "Ahmedabad University event page",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [],
+   "areas": "No single theme: theoretical and empirical papers in all areas of economics"
   },
   {
    "id": "rvu-iceb-2027",
@@ -163,12 +181,24 @@
      "19–20 Jan 2027"
     ]
    ],
-   "themes": "Institutions, planetary health and regenerative ecosystems",
    "note": "Presenter fees from ₹2,500 (PhD scholars) to ₹3,500 (faculty). Best Paper Award of ₹5,000 in each track.",
    "link": "https://rvu.edu.in/events/international-conference-2027/",
    "src": "RV University event page",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "Institutions, Planetary Health and Regenerative Ecosystems",
+   "subthemes": [
+    "Development Economics and Policy",
+    "Finance, Banking and Insurance",
+    "Applications of Operations Research, Data Analytics and Machine Learning",
+    "Consumer Behaviour and Marketing Techniques",
+    "Organisational Behaviour and Human Resource Management",
+    "Agriculture and Rural Economy",
+    "Energy, Environmental and Ecological Economics",
+    "Regenerative Ecosystems and Environmental Humanities"
+   ],
+   "areas": "",
+   "sublabel": "Tracks"
   },
   {
    "id": "ties-61-mysore",
@@ -196,12 +226,14 @@
      "21–23 Jan 2027"
     ]
    ],
-   "themes": "Quantitative economics, theoretical and applied econometrics",
    "note": "Hosted by the Department of Studies in Economics and Cooperation. Conference President: Prof. Ashima Goyal (IGIDR).",
    "link": "http://www.tiesindia.net/downloads/2026/CALL%20FOR%20PAPERS%2061st%20TIES%202026.pdf",
    "src": "TIES call for papers",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [],
+   "areas": "No single theme: research papers in the broad areas of quantitative economics and of theoretical and applied econometrics"
   },
   {
    "id": "jgu-acep-2027",
@@ -217,24 +249,42 @@
    "mode": "In person only",
    "start": "2027-01-28",
    "end": "2027-01-29",
-   "deadline": "",
-   "dlabel": "",
+   "deadline": "2026-12-17",
+   "dlabel": "Extended abstract (extended)",
    "dates": [
     [
-     "Extended abstract",
-     "Closed (10 Dec 2026)"
+     "Extended abstract (750–1,000 words)",
+     "17 Dec 2026 (extended)"
     ],
     [
      "Conference",
      "28–29 Jan 2027"
     ]
    ],
-   "themes": "Economics and public policy; early-career researchers and PhD candidates welcome",
-   "note": "Abstract submissions have closed.",
+   "note": "The abstract deadline has been extended to 17 December 2026. Early-career researchers and PhD candidates are welcome.",
    "link": "https://jgu.edu.in/jsgp/conferences/acep-2027/",
    "src": "JGU conference page",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [
+    "Challenges in global trade",
+    "Artificial intelligence, automation and the future of work",
+    "Climate change and environmental governance",
+    "Digital technologies and policy transformations",
+    "Geopolitical shifts and their policy implications",
+    "Welfare and social protection",
+    "Electoral politics and democracy",
+    "Urban and rural development futures",
+    "Health and education policy",
+    "Game theory and public policy",
+    "Science, technology and public policy",
+    "Social innovation and public policy",
+    "Environment and ecology",
+    "Complexity modelling, quantum decision theory and public policy"
+   ],
+   "areas": "",
+   "sublabel": "Topic areas (not limited to)"
   },
   {
    "id": "bits-acef-2027",
@@ -266,12 +316,14 @@
      "Link opens after 15 Dec 2026 (accepted papers)"
     ]
    ],
-   "themes": "All areas of economics and finance",
    "note": "Best Paper Awards, with a separate category for PhD scholars. Selected papers may be considered for Foreign Trade Review and Journal of Emerging Market Finance.",
    "link": "https://www.bits-pilani.ac.in/hyderabad/acef2027/",
    "src": "BITS Pilani conference site",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [],
+   "areas": "No single theme: theoretical and empirical papers in all areas of economics and finance"
   },
   {
    "id": "cdpp-mu-2027",
@@ -299,12 +351,29 @@
      "5–6 Feb 2027 (one listing says 19–20 Feb)"
     ]
    ],
-   "themes": "Law and economics, trade, governance, access to justice",
    "note": "Listings give different dates; confirm with the organisers.",
    "link": "https://inomics.com/conference/annual-conference-2027-law-economics-trade-and-justice-1554373",
    "src": "INOMICS listing",
    "official": false,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "Law, Economics, Trade and Justice",
+   "subthemes": [
+    "Access to justice and inequality",
+    "Criminal justice and vulnerable populations",
+    "Economic impact of judicial inefficiencies",
+    "Labour law and economic outcomes",
+    "Competition and regulatory policy",
+    "Trade governance and economic law",
+    "Trade agreements and dispute settlement",
+    "Anti-dumping and trade remedies",
+    "Intellectual property and international trade",
+    "Climate change and trade policy",
+    "Legal aid and representation",
+    "Alternative dispute resolution",
+    "Legal technology and digital justice"
+   ],
+   "areas": "",
+   "sublabel": "Sub-themes"
   },
   {
    "id": "oea-59-berhampur",
@@ -332,12 +401,14 @@
      "Details to be announced"
     ]
    ],
-   "themes": "Economics of Odisha and India",
    "note": "The official circular is not online yet; dates are from the organising team. The 58th conference was held at KIIT, Bhubaneswar, in February 2026.",
    "link": "",
    "src": "Organising team",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [],
+   "areas": "Themes not yet announced by the organisers"
   },
   {
    "id": "cci-12-2027",
@@ -357,20 +428,36 @@
    "dlabel": "",
    "dates": [
     [
-     "Paper submission",
+     "Abstracts",
      "Closed (extended to 31 Aug 2026)"
     ],
     [
+     "Full papers (selected authors)",
+     "1 Dec 2026"
+    ],
+    [
      "Conference",
-     "February/March 2027 (tentative)"
+     "February/March 2027 (tentative), New Delhi"
     ]
    ],
-   "themes": "Cartels, abuse of dominance, mergers, digital markets",
    "note": "Selected papers receive an honorarium of ₹30,000 and a certificate.",
-   "link": "https://www.cci.gov.in/annual-national-economics-conferences/details/139",
-   "src": "CCI website",
+   "link": "https://www.cci.gov.in/images/whatsnew/en/call-for-papers1787299002.pdf",
+   "src": "CCI call for papers",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "Economics of Competition Law",
+   "subthemes": [
+    "Market definition, measuring market power and abuse of dominance",
+    "Vertical restraints and competition",
+    "Horizontal agreements and cartelisation",
+    "Economics of platform markets and challenges for antitrust enforcement",
+    "Intellectual property rights and competition law",
+    "Artificial intelligence and competition law",
+    "Price and non-price effects of mergers",
+    "Any other issue in competition policy and law"
+   ],
+   "areas": "",
+   "sublabel": "Themes encouraged"
   },
   {
    "id": "icae3-christ-2027",
@@ -411,12 +498,23 @@
      "11–12 Mar 2027"
     ]
    ],
-   "themes": "Emerging technologies and interdisciplinary pathways to sustainable and inclusive economies",
    "note": "Poster presentations are accepted alongside papers.",
    "link": "https://icae.christuniversity.in/",
    "src": "ICAE 3.0 website",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "Emerging Technologies and Interdisciplinary Pathways to Sustainable and Inclusive Economies",
+   "subthemes": [
+    "Economics, Development and Sustainability",
+    "Emerging Technologies, Digital Economy and Future of Work",
+    "Business, Innovation and Entrepreneurship",
+    "Public Policy and Governance",
+    "Society and Human Development",
+    "Environment and Resources",
+    "Contemporary and Emerging Issues"
+   ],
+   "areas": "",
+   "sublabel": "Sub-theme groups"
   },
   {
    "id": "bits-icaef-2027",
@@ -452,12 +550,20 @@
      "19–20 Mar 2027"
     ]
    ],
-   "themes": "Applied economics and finance (four tracks)",
    "note": "No registration fee; travel and stay at own cost. One Best Paper Award per track.",
    "link": "https://www.bits-pilani.ac.in/?p=3102226",
    "src": "BITS Pilani event page",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [
+    "Microeconomics and Applied Economics",
+    "Macroeconomics and Economic Policy",
+    "Financial Markets, Banking and Investment",
+    "International Finance, FinTech and Emerging Issues"
+   ],
+   "areas": "",
+   "sublabel": "Tracks"
   },
   {
    "id": "dnlu-essay-2026",
@@ -485,12 +591,26 @@
      "March 2027"
     ]
    ],
-   "themes": "Law and economics, regulation and growth",
    "note": "Open to UG and PG students, research and PhD scholars, academicians and professionals. Prizes worth about ₹46,000 plus publication and internship.",
    "link": "https://lawbhoomi.com/2nd-national-essay-writing-competition-2-0-2026-by-centre-for-law-economics-dnlu-jabalpur/",
    "src": "LawBhoomi (listing)",
    "official": false,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "Evolving Dimensions of Law & Economics: Emerging Challenges, Regulatory Transformations and Global Perspectives",
+   "subthemes": [
+    "Economics of artificial intelligence and emerging technologies",
+    "Law and economics of digital competition and platform markets",
+    "Economics of data protection and privacy regulation",
+    "Law and economics of corporate insolvency and bankruptcy",
+    "Economic implications of India's FinTech and digital financial ecosystem",
+    "Economics of carbon markets and environmental regulation",
+    "Law and economics of gig work and labour market transformation",
+    "Economics of mergers, acquisitions and market concentration",
+    "Economic dimensions of gender equality and inclusive development",
+    "Law, economics and the governance of natural resources"
+   ],
+   "areas": "",
+   "sublabel": "Indicative sub-themes"
   },
   {
    "id": "hieec-2027",
@@ -514,12 +634,22 @@
      "5 Jan 2027, 11:59 pm US Eastern (morning of 6 Jan in India)"
     ]
    ],
-   "themes": "Economics essay for high-school students (grades 9–12)",
-   "note": "Open to school students in India; late entries are not accepted.",
+   "note": "Open to school students in India; late entries are not accepted. Open to high-school students (grades 9–12) worldwide; up to 1,500 words.",
    "link": "https://www.thehuea.org/competitions/hieec",
    "src": "HUEA website",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [
+    "Is AI the main reason young people are finding it harder to get a first job?",
+    "Will caps on international student numbers leave the host countries better or worse off?",
+    "Should a country's everyday payment system be free to use?",
+    "As climate risks grow, who should pay for damage to homes in the most dangerous places?",
+    "To what extent do big minimum-wage increases reduce inequality where many people work informally?",
+    "Pose and answer an economics question of your own"
+   ],
+   "areas": "",
+   "sublabel": "Essay prompts (choose one)"
   },
   {
    "id": "iaes-bupa-2027",
@@ -547,12 +677,14 @@
      "October 2027"
     ]
    ],
-   "themes": "Undergraduate research in any field of economics",
    "note": "Four finalists present their research orally.",
    "link": "https://www.iaes.org/bupa-apply/",
    "src": "IAES website",
    "official": true,
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "theme": "",
+   "subthemes": [],
+   "areas": "No theme: an undergraduate research paper on any economics topic"
   }
  ]
 }

@@ -2576,11 +2576,11 @@ nav::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;tr
 .live a.n{text-decoration:none;font-weight:600}
 .live a.n strong{font-size:20px;font-weight:800;margin-right:4px;font-variant-numeric:tabular-nums}
 .live a.n:hover{text-decoration:underline}
-.live .tick{flex-basis:100%;min-height:22px;color:var(--soft);font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.live .tick{flex-basis:100%;position:relative;height:22px;color:var(--soft);font-size:14px;overflow:hidden;contain:layout paint;transform:translateZ(0)}
 .live .tick a{color:var(--ink);font-weight:600;text-decoration:none}
 .live .tick a:hover{text-decoration:underline}
-.live .tick span{display:inline-block;transition:opacity .35s,transform .35s}
-.live .tick span.out{opacity:0;transform:translateY(8px)}
+.live .tick span{position:absolute;left:0;right:0;top:0;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;will-change:transform;backface-visibility:hidden;transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.live .tick span.below{transform:translateY(100%)}.live .tick span.above{transform:translateY(-100%)}
 /* tiles: spotlight follows the pointer, icon pops, sheen on badge */
 .tile{background:radial-gradient(280px circle at var(--mx,-400px) var(--my,-400px),color-mix(in srgb,var(--c) 13%,transparent),transparent 65%) var(--bg)}
 .tile:hover .ti{animation:ekPop .5s cubic-bezier(.3,1.6,.5,1)}
@@ -2696,9 +2696,12 @@ const renderLive=()=>{if(!LIVE)return;let box=$q('#live');
   <div class="tick"><span></span></div>`;
   if(!RM)$a('strong[data-n]',box).forEach(s=>{const n=+s.dataset.n,t0=performance.now(),D=1100;const st=now=>{const k=Math.min(1,(now-t0)/D);s.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
   tickI=0;showTick(true);clearInterval(tickT);if(LIVE.items.length>1&&!RM)tickT=setInterval(()=>{if(!box.matches(':hover'))showTick()},4500)};
-const showTick=(first)=>{const sp=$q('#live .tick span');if(!sp||!LIVE.items.length)return;const it=LIVE.items[tickI%LIVE.items.length];tickI++;
+const showTick=(first)=>{const box=$q('#live .tick');if(!box||!LIVE.items.length)return;const it=LIVE.items[tickI%LIVE.items.length];tickI++;
   const html=`${it.kind==='d'?(hi()?'अंतिम तिथि नज़दीक':'Closing soon'):(hi()?'नया':'New')} · <a href="${esc(it.href)}">${esc(it.t)}</a>${it.d?` · ${fmt(it.d)}`:''}`;
-  if(first||RM){sp.innerHTML=html;return}sp.classList.add('out');setTimeout(()=>{sp.innerHTML=html;sp.classList.remove('out')},350)};
+  const cur=box.querySelector('span:not(.above)');if(cur&&cur.innerHTML===html)return;
+  if(first||RM||!cur){box.innerHTML='';const sp=document.createElement('span');sp.innerHTML=html;box.appendChild(sp);return}
+  box.querySelectorAll('span.above').forEach(x=>x.remove());const nx=document.createElement('span');nx.className='below';nx.innerHTML=html;box.appendChild(nx);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{cur.classList.add('above');nx.classList.remove('below')}));setTimeout(()=>cur.remove(),700)};
 if(cta&&/^\//.test(jobsHref)){
   Promise.all([fetch(base.replace(/\/?$/,'/')+'notices.json',{cache:'no-cache'}).then(r=>r.json()),fetch(evHref.replace(/[^/]*$/,'').replace(/\/?$/,'/')+'events.json',{cache:'no-cache'}).then(r=>r.json())]).then(([J,E])=>{
     const N=J.notices||[],V=E.events||[];
@@ -2707,7 +2710,7 @@ if(cta&&/^\//.test(jobsHref)){
     const items=[];
     openJ.concat(openE).filter(x=>x.deadline||x.last).map(x=>({t:x.title+(x.org?' — '+x.org:''),d:x.deadline||x.last,href:x.deadline!==undefined?evHref:jobsHref})).filter(x=>x.d>=todayK).sort((a,b)=>a.d<b.d?-1:1).slice(0,3).forEach(x=>items.push({...x,kind:'d'}));
     openJ.concat(openE).slice().sort((a,b)=>(b.added||'')<(a.added||'')?-1:1).slice(0,4).forEach(x=>items.push({t:x.title+(x.org?' — '+x.org:''),href:x.deadline!==undefined?evHref:jobsHref,kind:'n'}));
-    LIVE={jobs:openJ.length,events:openE.length,items};renderLive()}).catch(()=>{});
+    {const seen=new Set();const u=[];items.forEach(x=>{if(!seen.has(x.t)){seen.add(x.t);u.push(x)}});items.length=0;u.forEach(x=>items.push(x))}LIVE={jobs:openJ.length,events:openE.length,items};renderLive()}).catch(()=>{});
 }
 
 /* ---- tiles: pointer spotlight ---- */
