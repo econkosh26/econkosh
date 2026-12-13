@@ -1132,8 +1132,8 @@ const sst=yW.reduce((a,v)=>a+v*v,0);const r2w=1-FE.ssr/sst;
 /* F test that all unit effects are zero */
 const Pool=lm(y,Xf.map(r=>[1].concat(r)),['c'].concat(nm),{cov:'classical'});const Fu=((Pool.ssr-FE.ssr)/(N-1))/(FE.ssr/dfFE);
 /* between regression */
-const gb=[...groups.keys()];const Yb=gb.map(g=>ybar.get(g)),Xb=gb.map(g=>[1].concat(xbar.get(g)));let RE=null,haus=null,s2u=NaN;
-if(N>K+1){const Bt=lm(Yb,Xb,['c'].concat(nm),{cov:'classical'});const Tbar=N/Ti.reduce((a,t)=>a+1/t,0);s2u=Math.max(0,Bt.ssr/(N-K-1)-s2e/Tbar);
+const gb=[...groups.keys()];const Yb=gb.map(g=>ybar.get(g));/* between step: drop columns whose unit means do not vary (year dummies in a balanced panel) */const kB=Array.from({length:K},(_,j)=>j).filter(j=>{const v=gb.map(g=>xbar.get(g)[j]);const m=mean(v);return v.some(x=>Math.abs(x-m)>1e-10)});const Xb=gb.map(g=>[1].concat(kB.map(j=>xbar.get(g)[j])));const KB=kB.length;let RE=null,haus=null,s2u=NaN;
+if(N>KB+1){const Bt=lm(Yb,Xb,['c'].concat(kB.map(j=>nm[j])),{cov:'classical'});const Tbar=N/Ti.reduce((a,t)=>a+1/t,0);s2u=Math.max(0,Bt.ssr/(N-KB-1)-s2e/Tbar);
 const theta=new Map();for(const [g,ix] of groups){const T=ix.length;theta.set(g,1-Math.sqrt(s2e/(T*s2u+s2e)))}
 const yR=y.map((v,i)=>v-theta.get(id[i])*ybar.get(id[i])),XR=Xf.map((r,i)=>{const th=theta.get(id[i]),mx=xbar.get(id[i]);return [1-th].concat(r.map((v,j)=>v-th*mx[j]))});
 RE=lm(yR,XR,['Constant'].concat(nm),{cov:o.cov==='classical'?'classical':'cluster',cluster:id});
