@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-14",
-  "updatedTime": "03:45 IST",
+  "updatedTime": "04:20 IST",
   "checks": [
    "Economics associations: IEA, TIES, ISLE, ISAE, IASSI, OEA and other state associations",
    "Universities, IITs, IIMs and research institutes (ISI, DSE, IGIDR, CDS, IEG, MSE)",
@@ -374,6 +374,45 @@
    ],
    "areas": "",
    "sublabel": "Sub-themes"
+  },
+  {
+   "id": "iitk-rsd-2027",
+   "type": "conference",
+   "formats": [
+    "paper"
+   ],
+   "scope": "National",
+   "title": "Research Scholars' Day 2027",
+   "org": "Department of Economic Sciences, IIT Kanpur",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "mode": "In person",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "deadline": "",
+   "dlabel": "",
+   "dates": [
+    [
+     "Paper submission",
+     "Closed (30 Nov 2026)"
+    ],
+    [
+     "Pre-event workshop",
+     "11 Feb 2027"
+    ],
+    [
+     "Conference",
+     "12–13 Feb 2027"
+    ]
+   ],
+   "theme": "",
+   "subthemes": [],
+   "areas": "Open call: unpublished papers by PhD students across India",
+   "note": "Accommodation is provided to presenters. Keynote speakers: Prof. Tridip Ray (ISI Delhi) and Prof. Kunal Dasgupta (IIM Bangalore).",
+   "link": "https://iitk.ac.in/eco/data/RSD_Poster_2027.pdf",
+   "src": "IIT Kanpur call for papers",
+   "official": true,
+   "added": "2026-12-14"
   },
   {
    "id": "oea-59-berhampur",
