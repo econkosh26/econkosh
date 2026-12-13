@@ -57,7 +57,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:var(--card);outline:n
 @media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0 8px;padding-top:6px}.logo{flex:1 1 auto}nav .scroll{order:3;margin-left:-10px;flex:1 1 calc(100% - 120px)}nav .more{order:4}}
 </style>
 <nav aria-label="Sections"><div class="wrap">
-<a class="logo" href="#top" aria-label="EconKosh home"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="currentColor"/><path d="M8 26 L14.5 19.5 L19.5 23 L25.5 14" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--bg)"/><circle cx="8" cy="26" r="3.2" fill="#e6261f"/><circle cx="27" cy="11.5" r="5" fill="#ffb400"/><circle cx="27" cy="11.5" r="2.5" fill="none" stroke="#a86f00" stroke-width="1.3"/></svg><span>Econ<b>Kosh</b></span></a>
+<a class="logo" href="#top" aria-label="EconKosh home"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="currentColor"/><path d="M8 26 L14.5 19.5 L19.5 23 L25.5 14" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--bg)"/><circle cx="8" cy="26" r="3.2" fill="#e6261f"/><g class="coin"><circle cx="27" cy="11.5" r="5" fill="#ffb400"/><circle cx="27" cy="11.5" r="2.5" fill="none" stroke="#a86f00" stroke-width="1.3"/></g></svg><span>Econ<b>Kosh</b></span></a>
 <div class="scroll"><a href="#" data-i18n="n_home">Home</a><a href="#navigator" data-i18n="n_navg">Navigator</a><a href="#desk" data-i18n="n_an">Analysis</a><a href="#tools" data-i18n="n_tools">Calculators</a><a href="#charts" data-i18n="n_charts">Charts</a><a href="#data" data-i18n="n_data">Data</a><a href="#journals" data-i18n="n_jour">Journals</a><a href="#net" data-i18n="n_net">NET/SET</a><a href="#interview" data-i18n="n_int">Interview</a><a href="/jobs/" data-i18n="n_jobs">Jobs &amp; internships</a><a href="/events/" data-i18n="n_conf">Academic events</a></div>
 <button type="button" class="langbtn" id="langb" aria-label="हिन्दी में बदलें">हिन्दी</button>
 </div></nav>
@@ -2363,5 +2363,199 @@ mm.addEventListener('click',e=>{if(e.target.closest('a'))setTimeout(close,150)})
 const navRO=new ResizeObserver(()=>requestAnimationFrame(fit));navRO.observe(document.querySelector('nav .wrap'));addEventListener('hashchange',()=>setTimeout(()=>mb.classList.toggle('cur',!!mm.querySelector('a.cur')),0));$('langb').addEventListener('click',()=>setTimeout(fit,0));document.fonts?.ready.then(fit);fit()}
 }
 </script>
+<!-- ===== EconKosh motion layer (home) ===== -->
+<style>
+/* scroll progress drawn on the nav's bottom rule */
+nav::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;transform:scaleX(var(--ekp,0));transform-origin:left;background:linear-gradient(90deg,#e6261f,#ffb400 35%,#00a05a 65%,#0a5cff);pointer-events:none}
+/* logo: line draws, coin drops in; coin flips on hover */
+.logo svg path{stroke-dasharray:28;animation:ekDraw .9s .15s cubic-bezier(.3,.7,.2,1) both}
+.logo .coin{transform-box:fill-box;transform-origin:center;animation:ekCoin .55s .9s cubic-bezier(.2,1.6,.4,1) both}
+.logo:hover .coin{animation:ekFlip .7s ease-in-out}
+@keyframes ekDraw{from{stroke-dashoffset:28}to{stroke-dashoffset:0}}
+@keyframes ekCoin{from{transform:translateY(-9px) scale(.3);opacity:0}to{transform:none;opacity:1}}
+@keyframes ekFlip{50%{transform:scaleX(-1)}}
+/* hero entrance */
+@media (prefers-reduced-motion:no-preference){
+.hero h1,.hero .tag,.hero .lead,.hero .cta,.hero .live{animation:ekUp .7s cubic-bezier(.2,.8,.2,1) both}
+.hero .tag{animation-delay:.08s}.hero .lead{animation-delay:.16s}.hero .cta{animation-delay:.24s}.hero .live{animation-delay:.34s}
+.map{animation:ekFade .5s .1s both}
+}
+@keyframes ekUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes ekFade{from{opacity:0}to{opacity:1}}
+.btn{transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.btn.p::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-110%);pointer-events:none}
+.btn.p:hover::after{transform:translateX(110%);transition:transform .7s ease}
+/* metro map */
+.map .st{cursor:pointer;outline:none}
+.map .st .ring{fill:none;stroke:var(--red);stroke-width:4;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .2s,transform .2s;transform:scale(.7)}
+.map .st:hover .ring,.map .st:focus-visible .ring{opacity:1;transform:scale(1)}
+.map .stn{transition:fill .25s}
+.map .stn.hit{fill:var(--amber)}
+.map text.hit{fill:var(--red)}
+.map text{transition:fill .25s}
+.maphint{margin:6px 0 0;font-size:13.5px;color:var(--soft);text-align:center}
+.maphint b{color:var(--ink)}
+/* live strip */
+.live{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:15px;border:1.5px solid var(--line);border-radius:16px;padding:10px 14px;background:var(--card);max-width:560px}
+.live[hidden]{display:none}
+.live .dot{width:10px;height:10px;border-radius:50%;background:var(--green);position:relative;flex:none}
+.live .dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--green);animation:ekPing 1.8s ease-out infinite}
+@keyframes ekPing{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}
+.live .lt{font-weight:800;letter-spacing:.02em;text-transform:uppercase;font-size:12.5px;color:var(--green)}
+.live a.n{text-decoration:none;font-weight:600}
+.live a.n strong{font-size:20px;font-weight:800;margin-right:4px;font-variant-numeric:tabular-nums}
+.live a.n:hover{text-decoration:underline}
+.live .tick{flex-basis:100%;min-height:22px;color:var(--soft);font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.live .tick a{color:var(--ink);font-weight:600;text-decoration:none}
+.live .tick a:hover{text-decoration:underline}
+.live .tick span{display:inline-block;transition:opacity .35s,transform .35s}
+.live .tick span.out{opacity:0;transform:translateY(8px)}
+/* tiles: spotlight follows the pointer, icon pops, sheen on badge */
+.tile{background:radial-gradient(280px circle at var(--mx,-400px) var(--my,-400px),color-mix(in srgb,var(--c) 13%,transparent),transparent 65%) var(--bg)}
+.tile:hover .ti{animation:ekPop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes ekPop{40%{transform:scale(1.18) rotate(-6deg)}}
+.tile i{overflow:hidden}
+.tile i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);animation:ekShine 3.2s 1.5s infinite}
+@keyframes ekShine{0%{transform:translateX(-120%)}35%,100%{transform:translateX(120%)}}
+.tile i{position:absolute}
+/* scroll reveal (only added by script when motion is allowed) */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.why .gp{transition:transform .2s}
+.why .gp:hover{transform:translateY(-4px)}
+.pl{transition:transform .2s,box-shadow .2s}
+.pl:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.1)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.btn:hover,.pl:hover,.why .gp:hover{transform:none}}
+</style>
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hi=()=>document.documentElement.lang==='hi';
+const $q=(s,r=document)=>r.querySelector(s),$a=(s,r=document)=>[...r.querySelectorAll(s)];
+const SVGNS='http://www.w3.org/2000/svg';
+const mk=(t,a={},p)=>{const e=document.createElementNS(SVGNS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+
+/* ---- scroll progress ---- */
+const nav=$q('nav');let tk=0;
+const prog=()=>{tk=0;const h=document.documentElement.scrollHeight-innerHeight;nav.style.setProperty('--ekp',h>0?Math.min(1,scrollY/h):0)};
+addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(prog)}},{passive:true});addEventListener('resize',prog);prog();
+
+/* ---- metro map ---- */
+const svg=$q('.map svg');
+const jobsA=$q('nav a[data-i18n=n_jobs]')||$q('a[data-i18n=n_jobs]');
+const jobsHref=jobsA?jobsA.getAttribute('href'):'/jobs/';
+if(svg){
+  const lines=$a('g:nth-of-type(1) path',svg);
+  const stnG=$q('g:nth-of-type(2)',svg);
+  const stnEls=[...stnG.children];
+  const texts=$a('g:nth-of-type(3) text',svg);
+  // stations left to right (x on the main line)
+  const ST=[
+    {x:60,el:stnEls[0],to:'#data',en:'Find data: open the Data finder',hi:'डेटा खोजें'},
+    {x:160,el:stnEls[1],to:'#recipes',en:'Clean it: open Method recipes',hi:'मेथड रेसिपी'},
+    {x:252,el:stnEls[5],to:'#navigator',en:'Choose method: open the Research navigator',hi:'रिसर्च नेविगेटर'},
+    {x:360,el:stnEls[2],to:'#desk',en:'Run code: open Analysis check',hi:'एनालिसिस चेक'},
+    {x:460,el:stnEls[3],to:'#journals',en:'Publish: open the Journal finder',hi:'जर्नल फ़ाइंडर'},
+    {x:545,el:stnEls[4],to:jobsHref,en:'Career: open Jobs and internships',hi:'नौकरियाँ व इंटर्नशिप'}];
+  ST.forEach(s=>{s.el.classList.add('stn');s.tx=texts.filter(t=>Math.abs(+t.getAttribute('x')-s.x)<3)});
+  // clickable station links
+  const linkG=mk('g',{},svg);
+  ST.forEach(s=>{const a=mk('a',{href:s.to,class:'st','aria-label':s.en},linkG);mk('title',{},a).textContent=s.en;
+    if(s.x===252)mk('rect',{x:220,y:184,width:64,height:52,rx:24,class:'ring'},a);else mk('circle',{cx:s.x,cy:210,r:22,class:'ring'},a);
+    mk('rect',{x:s.x-34,y:s.x===252?180:160,width:68,height:s.x===252?112:112,fill:'transparent'},a);
+    s.a=a});
+  const hint=document.createElement('p');hint.className='maphint';svg.parentNode.appendChild(hint);
+  const drawHint=()=>{hint.innerHTML=hi()?'<b>सुझाव:</b> किसी भी स्टेशन पर क्लिक करें और सीधे वहाँ पहुँचें।':'<b>Tip:</b> click any station to jump straight there.';ST.forEach(s=>s.a.setAttribute('aria-label',hi()?s.hi:s.en))};
+  drawHint();
+
+  if(!RM){
+    // draw the lines one after another
+    lines.forEach((p,i)=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;
+      p.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:i===4?1100:900,delay:i===4?150:500+i*180,easing:'cubic-bezier(.4,.1,.2,1)',fill:'forwards'})});
+    stnEls.forEach((c,i)=>c.animate([{opacity:0,transform:'scale(.2)'},{opacity:1,transform:'scale(1)'}],{duration:420,delay:700+i*90,easing:'cubic-bezier(.2,1.6,.4,1)',fill:'backwards'}));
+    stnEls.forEach(c=>{c.style.transformBox='fill-box';c.style.transformOrigin='center'});
+    $a('g:nth-of-type(3) text, g:nth-of-type(4) text, g:nth-of-type(5) text',svg).forEach((t,i)=>t.animate([{opacity:0},{opacity:1}],{duration:500,delay:1100+i*40,fill:'backwards'}));
+
+    // feeder dots flowing along the coloured lines into the interchange
+    const feeds=lines.slice(0,4).map((p,i)=>({p,L:p.getTotalLength(),off:i*0.25,c:mk('circle',{r:5.5,fill:'var(--bg)',stroke:p.getAttribute('stroke'),'stroke-width':3,opacity:0},svg)}));
+    // the train
+    const train=mk('g',{opacity:0},svg);
+    mk('rect',{x:-21,y:-11,width:42,height:22,rx:11,fill:'#e6261f',stroke:'var(--bg)','stroke-width':3},train);
+    [-9,0,9].forEach(x=>mk('rect',{x:x-3,y:-4,width:6,height:6,rx:1.5,fill:'#fff',opacity:.9},train));
+    const glow=mk('rect',{x:0,y:204,width:0,height:12,rx:6,fill:'url(#ekTrail)'},svg);
+    const defs=mk('defs',{},svg);const gr=mk('linearGradient',{id:'ekTrail'},defs);mk('stop',{offset:0,'stop-color':'#ffb400','stop-opacity':0},gr);mk('stop',{offset:1,'stop-color':'#ffb400','stop-opacity':.9},gr);
+    svg.insertBefore(glow,stnG);
+    linkG.parentNode.appendChild(linkG); // keep links on top
+
+    const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+    const MOVE=1150,DWELL=650,START=2300;
+    const legs=ST.length-1,cycle=legs*(MOVE+DWELL)+1400;
+    let t0=null,run=true,last=-1;
+    const io=new IntersectionObserver(es=>{run=es[0].isIntersecting},{threshold:.05});io.observe(svg);
+    const frame=now=>{requestAnimationFrame(frame);if(!run||document.hidden){t0=null;return}
+      if(t0===null)t0=now-((last<0)?0:last);const el=now-t0;last=el;
+      // feeders
+      if(el>1500)feeds.forEach(f=>{const k=((el-1500)/5200+f.off)%1;const pt=f.p.getPointAtLength(k*f.L);f.c.setAttribute('cx',pt.x);f.c.setAttribute('cy',pt.y);f.c.setAttribute('opacity',k<.08?k/.08:k>.9?(1-k)/.1:1)});
+      if(el<START)return;
+      const ct=(el-START)%cycle;const leg=Math.floor(ct/(MOVE+DWELL));let x,at=-1;
+      if(leg>=legs){x=ST[legs].x;at=legs;const fade=(ct-legs*(MOVE+DWELL))/1400;train.setAttribute('opacity',Math.max(0,1-fade*1.6))}
+      else{const lt=ct-leg*(MOVE+DWELL);train.setAttribute('opacity',1);
+        if(lt<MOVE){const k=ease(lt/MOVE);x=ST[leg].x+(ST[leg+1].x-ST[leg].x)*k;const sp=Math.sin(Math.PI*(lt/MOVE));glow.setAttribute('x',x-21-70*sp);glow.setAttribute('width',70*sp)}
+        else{x=ST[leg+1].x;at=leg+1;glow.setAttribute('width',0)}}
+      train.setAttribute('transform',`translate(${x},210)`);
+      ST.forEach((s,i)=>{const on=i===at;s.el.classList.toggle('hit',on);s.tx.forEach(t=>t.classList.toggle('hit',on))})};
+    requestAnimationFrame(frame);
+  }
+  window.ekMapHint=drawHint;
+}
+
+/* ---- live strip from the daily data ---- */
+const cta=$q('.hero .cta');
+const base=jobsHref.replace(/[^/]*$/,'');
+const evA=$q('nav a[data-i18n=n_conf]')||$q('a[data-i18n=n_conf]');const evHref=evA?evA.getAttribute('href'):'/events/';
+let LIVE=null,tickI=0,tickT=null;
+const todayK=(()=>{const d=new Date(Date.now()+5.5*3600e3);return d.toISOString().slice(0,10)})();
+const fmt=s=>{if(!s)return'';const d=new Date(s+'T00:00:00');return d.toLocaleDateString(hi()?'hi-IN':'en-IN',{day:'numeric',month:'short'})};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const renderLive=()=>{if(!LIVE)return;let box=$q('#live');
+  if(!box){box=document.createElement('div');box.className='live';box.id='live';cta.after(box)}
+  box.innerHTML=`<span class="dot" aria-hidden="true"></span><span class="lt">${hi()?'आज लाइव':'Live today'}</span>
+  <a class="n" href="${esc(jobsHref)}"><strong data-n="${LIVE.jobs}">${RM?LIVE.jobs:0}</strong>${hi()?'खुले व आगामी अवसर':'open and upcoming opportunities'}</a>
+  <a class="n" href="${esc(evHref)}"><strong data-n="${LIVE.events}">${RM?LIVE.events:0}</strong>${hi()?'शैक्षणिक कार्यक्रम':'academic events'}</a>
+  <div class="tick"><span></span></div>`;
+  if(!RM)$a('strong[data-n]',box).forEach(s=>{const n=+s.dataset.n,t0=performance.now(),D=1100;const st=now=>{const k=Math.min(1,(now-t0)/D);s.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
+  tickI=0;showTick(true);clearInterval(tickT);if(LIVE.items.length>1&&!RM)tickT=setInterval(()=>{if(!box.matches(':hover'))showTick()},4500)};
+const showTick=(first)=>{const sp=$q('#live .tick span');if(!sp||!LIVE.items.length)return;const it=LIVE.items[tickI%LIVE.items.length];tickI++;
+  const html=`${it.kind==='d'?(hi()?'अंतिम तिथि नज़दीक':'Closing soon'):(hi()?'नया':'New')} · <a href="${esc(it.href)}">${esc(it.t)}</a>${it.d?` · ${fmt(it.d)}`:''}`;
+  if(first||RM){sp.innerHTML=html;return}sp.classList.add('out');setTimeout(()=>{sp.innerHTML=html;sp.classList.remove('out')},350)};
+if(cta&&/^\//.test(jobsHref)){
+  Promise.all([fetch(base.replace(/\/?$/,'/')+'notices.json',{cache:'no-cache'}).then(r=>r.json()),fetch(evHref.replace(/[^/]*$/,'').replace(/\/?$/,'/')+'events.json',{cache:'no-cache'}).then(r=>r.json())]).then(([J,E])=>{
+    const N=J.notices||[],V=E.events||[];
+    const openJ=N.filter(n=>n.status!=='closed'&&(!n.last||n.last>=todayK));
+    const openE=V.filter(e=>(e.end||e.start||e.deadline||'9999')>=todayK);
+    const items=[];
+    openJ.concat(openE).filter(x=>x.deadline||x.last).map(x=>({t:x.title+(x.org?' — '+x.org:''),d:x.deadline||x.last,href:x.deadline!==undefined?evHref:jobsHref})).filter(x=>x.d>=todayK).sort((a,b)=>a.d<b.d?-1:1).slice(0,3).forEach(x=>items.push({...x,kind:'d'}));
+    openJ.concat(openE).slice().sort((a,b)=>(b.added||'')<(a.added||'')?-1:1).slice(0,4).forEach(x=>items.push({t:x.title+(x.org?' — '+x.org:''),href:x.deadline!==undefined?evHref:jobsHref,kind:'n'}));
+    LIVE={jobs:openJ.length,events:openE.length,items};renderLive()}).catch(()=>{});
+}
+
+/* ---- tiles: pointer spotlight ---- */
+$a('.tile').forEach(t=>t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* ---- reveal on scroll ---- */
+if(!RM&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  const groups=[['.tile',45],['.gp',90],['.pl',90],['.sv',50],['.tool',40],['.rc',40]];
+  const add=(el,d)=>{const r=el.getBoundingClientRect();const hidden=!el.offsetParent;if(!hidden&&r.top<innerHeight*.92)return;el.classList.add('rv');el.style.setProperty('--d',d+'s');io.observe(el)};
+  groups.forEach(([s,step])=>{let i=0,prev=null;$a(s).forEach(el=>{if(el.parentElement!==prev){i=0;prev=el.parentElement}add(el,Math.min(i++,10)*step/1000)})});
+  $a('section.band > .wrap > h2, section.band > .wrap > .sub, .qday').forEach(el=>add(el,0));
+}
+
+/* ---- keep Hindi/English in sync ---- */
+const lb=$q('#langb');if(lb)lb.addEventListener('click',()=>setTimeout(()=>{if(window.ekMapHint)window.ekMapHint();renderLive()},30));
+})();
+</script>
+
 </body>
 </html>
