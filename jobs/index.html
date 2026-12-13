@@ -186,7 +186,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <div><h3 data-i="how3">Always confirm before applying</h3><p data-i="how3p">Dates and eligibility can change through corrigenda. Notices marked “from a job portal” could not yet be matched to the institution's own page. Open the official notice before you apply or pay any fee.</p></div>
 </div>
 </div></section>
-<footer><div class="wrap"><span><b>EconKosh</b> · <span data-i="f1">Jobs and admissions for economists</span></span><span data-i="f2">Free to use. No sign-up. Saved notices stay in your browser only.</span></div></footer>
+<footer><div class="wrap"><span><b>EconKosh</b> · <span data-i="f1">Jobs and admissions for economists</span></span><span><span data-i="f2">Free to use. No sign-up. Saved notices stay in your browser only.</span> · <a href="#" data-feedback="2" style="color:inherit">Report a wrong listing or send a suggestion</a></span></div></footer>
 <style>
 .acct{flex:none;position:relative}
 .acct>button{font:inherit;font-weight:800;border:2px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px 6px 6px;min-height:44px;cursor:pointer;display:flex;align-items:center;gap:8px}
@@ -404,5 +404,85 @@ if(S){const mo=new MutationObserver(()=>S.querySelectorAll('b').forEach(up));mo.
 })();
 </script>
 
+<!-- EconKosh suggestions box -->
+<style>
+.ekfb-btn{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--ink);color:var(--bg);font:600 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;padding:11px 16px;border-radius:999px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:transform .2s}
+.ekfb-btn:hover{transform:translateY(-2px)}.ekfb-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.ekfb-btn svg{width:16px;height:16px;flex:none}
+.ekfb-ov{position:fixed;inset:0;z-index:95;background:rgba(10,12,16,.55);display:flex;align-items:flex-end;justify-content:flex-end;padding:18px}
+.ekfb-ov[hidden]{display:none!important}
+.ekfb{width:min(440px,100%);max-height:calc(100vh - 36px);overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;box-shadow:0 18px 50px rgba(0,0,0,.3);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;animation:ekfbIn .25s ease-out}
+@keyframes ekfbIn{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+.ekfb h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}.ekfb p.s{margin:0 0 14px;color:var(--soft);font-size:14px}
+.ekfb .x{float:right;border:0;background:none;color:var(--soft);font-size:22px;line-height:1;cursor:pointer;padding:2px 6px;margin:-6px -8px 0 0}
+.ekfb label{display:block;font-weight:600;font-size:13.5px;margin:12px 0 5px}.ekfb label span{font-weight:400;color:var(--soft)}
+.ekfb .kinds{display:flex;flex-wrap:wrap;gap:6px}
+.ekfb .kinds button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+.ekfb .kinds button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ekfb textarea,.ekfb input[type=text],.ekfb input[type=email]{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 12px;font:inherit}
+.ekfb textarea{min-height:120px;resize:vertical}
+.ekfb textarea:focus,.ekfb input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.ekfb .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:480px){.ekfb .row{grid-template-columns:1fr}}
+.ekfb .cnt{font-size:12px;color:var(--soft);text-align:right;margin-top:3px}
+.ekfb .go{margin-top:16px;width:100%;border:0;background:var(--blue);color:#fff;font:700 15px/1 system-ui,sans-serif;padding:13px;border-radius:10px;cursor:pointer}
+.ekfb .go[disabled]{opacity:.6;cursor:wait}
+.ekfb .msg{margin-top:12px;font-size:14px}.ekfb .msg.ok{color:var(--green)}.ekfb .msg.err{color:var(--red)}
+.ekfb .pv{font-size:12.5px;color:var(--soft);margin-top:10px}
+.ekfb .hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+@media print{.ekfb-btn,.ekfb-ov{display:none!important}}
+</style>
+<button type="button" class="ekfb-btn" id="ekfb-open" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span id="ekfb-bl">Suggestions</span></button>
+<div class="ekfb-ov" id="ekfb-ov" hidden><form class="ekfb" id="ekfb" role="dialog" aria-modal="true" aria-labelledby="ekfb-h" novalidate>
+<button type="button" class="x" id="ekfb-x" aria-label="Close">×</button>
+<h2 id="ekfb-h">Suggestions and complaints</h2>
+<p class="s" id="ekfb-s">Tell us what to add, what is wrong, or what did not work. Every message is read by the EconKosh team.</p>
+<label id="ekfb-kl">What is it about?</label>
+<div class="kinds" id="ekfb-kinds" role="group" aria-labelledby="ekfb-kl"></div>
+<label for="ekfb-m" id="ekfb-ml">Your message</label>
+<textarea id="ekfb-m" maxlength="3000" required></textarea>
+<div class="cnt" id="ekfb-c">0 / 3000</div>
+<div class="row"><div><label for="ekfb-n" id="ekfb-nl">Name <span>(optional)</span></label><input type="text" id="ekfb-n" maxlength="80" autocomplete="name"></div>
+<div><label for="ekfb-e" id="ekfb-el">Email <span>(optional, for a reply)</span></label><input type="email" id="ekfb-e" maxlength="120" autocomplete="email"></div></div>
+<div class="hp" aria-hidden="true"><input type="text" id="ekfb-hp" tabindex="-1" autocomplete="off"></div>
+<button type="submit" class="go" id="ekfb-go">Send message</button>
+<div class="msg" id="ekfb-r" role="status" aria-live="polite"></div>
+<p class="pv" id="ekfb-pv">We receive only what you type here, plus the page you were on. Your research data is never attached.</p>
+</form></div>
+<script>
+(()=>{const TO='econkosh@gmail.com',EP='https://formsubmit.co/ajax/'+TO;
+const $=i=>document.getElementById(i);const hi=()=>document.documentElement.lang==='hi';
+const T={en:{b:'Suggestions',h:'Suggestions and complaints',s:'Tell us what to add, what is wrong, or what did not work. Every message is read by the EconKosh team.',k:'What is it about?',m:'Your message',ph:'For example: the poverty tool should accept a state-wise poverty line, or a job link is broken…',n:'Name <span>(optional)</span>',e:'Email <span>(optional, for a reply)</span>',go:'Send message',sending:'Sending…',ok:'Thank you. Your message has reached the EconKosh team.',short:'Please write a few words first.',bad:'That email address does not look right. Fix it or leave it empty.',err:'Could not send right now. Please email us at ',pv:'We receive only what you type here, plus the page you were on. Your research data is never attached.',kinds:['Suggestion','Complaint','Wrong or outdated listing','Something is not working','New feature idea','Other']},
+hi:{b:'सुझाव',h:'सुझाव और शिकायतें',s:'बताइए क्या जोड़ें, क्या गलत है, या क्या काम नहीं किया। हर संदेश EconKosh टीम पढ़ती है।',k:'विषय क्या है?',m:'आपका संदेश',ph:'उदाहरण: गरीबी टूल में राज्यवार गरीबी रेखा हो, या किसी नौकरी का लिंक काम नहीं कर रहा…',n:'नाम <span>(वैकल्पिक)</span>',e:'ईमेल <span>(वैकल्पिक, जवाब के लिए)</span>',go:'संदेश भेजें',sending:'भेजा जा रहा है…',ok:'धन्यवाद। आपका संदेश EconKosh टीम तक पहुँच गया है।',short:'कृपया पहले कुछ शब्द लिखें।',bad:'यह ईमेल सही नहीं लगता। ठीक करें या खाली छोड़ दें।',err:'अभी भेजा नहीं जा सका। कृपया ईमेल करें: ',pv:'हमें केवल वही मिलता है जो आप यहाँ लिखते हैं और वह पेज जिस पर आप थे। आपका डेटा कभी नहीं जुड़ता।',kinds:['सुझाव','शिकायत','गलत या पुरानी सूचना','कुछ काम नहीं कर रहा','नई सुविधा का विचार','अन्य']}};
+const KEN=T.en.kinds;let kind=0,last=null,busy=false;
+const L=()=>T[hi()?'hi':'en'];
+const paint=()=>{const t=L();$('ekfb-bl').textContent=t.b;$('ekfb-h').textContent=t.h;$('ekfb-s').textContent=t.s;$('ekfb-kl').textContent=t.k;$('ekfb-ml').textContent=t.m;$('ekfb-m').placeholder=t.ph;$('ekfb-nl').innerHTML=t.n;$('ekfb-el').innerHTML=t.e;if(!busy)$('ekfb-go').textContent=t.go;$('ekfb-pv').textContent=t.pv;
+  $('ekfb-kinds').innerHTML=t.kinds.map((k,i)=>`<button type="button" data-k="${i}" aria-pressed="${i===kind}">${k}</button>`).join('')};
+const open=(k)=>{if(typeof k==='number')kind=k;last=document.activeElement;paint();$('ekfb-r').textContent='';$('ekfb-r').className='msg';$('ekfb-ov').hidden=false;setTimeout(()=>$('ekfb-m').focus(),50)};
+const close=()=>{$('ekfb-ov').hidden=true;if(last&&last.focus)last.focus()};
+window.ekFeedback=open;
+$('ekfb-open').onclick=()=>open();$('ekfb-x').onclick=close;
+$('ekfb-ov').addEventListener('click',e=>{if(e.target.id==='ekfb-ov')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('ekfb-ov').hidden)close()});
+$('ekfb-kinds').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;kind=+b.dataset.k;[...$('ekfb-kinds').children].forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('ekfb-m').addEventListener('input',()=>{$('ekfb-c').textContent=$('ekfb-m').value.length+' / 3000'});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-feedback]');if(a){e.preventDefault();open(+(a.dataset.feedback||0))}});
+new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+const fail=()=>{const t=L(),r=$('ekfb-r');r.className='msg err';r.innerHTML=t.err+`<a href="mailto:${TO}?subject=${encodeURIComponent('EconKosh: '+KEN[kind])}&body=${encodeURIComponent($('ekfb-m').value)}">${TO}</a>`};
+$('ekfb').addEventListener('submit',async e=>{e.preventDefault();if(busy)return;const t=L(),r=$('ekfb-r'),m=$('ekfb-m').value.trim(),em=$('ekfb-e').value.trim();
+  if(m.length<3){r.className='msg err';r.textContent=t.short;$('ekfb-m').focus();return}
+  if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){r.className='msg err';r.textContent=t.bad;$('ekfb-e').focus();return}
+  if($('ekfb-hp').value){r.className='msg ok';r.textContent=t.ok;return}
+  busy=true;const go=$('ekfb-go');go.disabled=true;go.textContent=t.sending;r.textContent='';
+  const body={_subject:'EconKosh '+KEN[kind]+': '+m.slice(0,60).replace(/\s+/g,' '),_template:'table',_captcha:'false',Type:KEN[kind],Message:m,Name:$('ekfb-n').value.trim()||'(not given)',Email:em||'(not given)',Page:location.href.split('#')[0].split('?')[0]+(location.hash||''),Language:hi()?'Hindi':'English',Sent:new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})+' IST'};
+  if(em)body._replyto=em;
+  try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),15000);
+    const res=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl.signal});clearTimeout(tm);
+    const j=await res.json().catch(()=>({}));
+    if(res.ok&&String(j.success)!=='false'){r.className='msg ok';r.textContent=t.ok;$('ekfb-m').value='';$('ekfb-c').textContent='0 / 3000'}else fail()}
+  catch(_){fail()}
+  busy=false;go.disabled=false;go.textContent=t.go});
+paint()})();
+</script>
+<!-- /EconKosh suggestions box -->
 </body>
 </html>
