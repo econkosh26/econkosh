@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-13",
-  "updatedTime": "19:45 IST",
+  "updatedTime": "22:59 IST",
   "checks": [
    "University and college recruitment pages",
    "IIT, IIM and NIT faculty and PhD pages",
@@ -408,12 +408,12 @@
     ],
     [
      "Exam window",
-     "1–5, 8, 12–20, 24–25 Mar 2027 (tentative)"
+     "2–5, 8–9, 12, 15–19, 24–25 and 29–31 Mar 2027 (revised, tentative)"
     ]
    ],
-   "note": "Used by DU, JNU, BHU, central universities and many others for Master's admissions. Watch the NTA site for the information bulletin.",
+   "note": "Used by DU, JNU, BHU, central universities and many others for Master's admissions. NTA revised the exam dates in its calendar of 26 Oct 2026; watch the NTA site for the information bulletin.",
    "link": "https://exams.nta.nic.in/cuet-pg/",
-   "src": "NTA tentative calendar (via news reports)",
+   "src": "NTA revised exam calendar, 26 Oct 2026 (via news reports)",
    "official": true,
    "added": "2026-12-13"
   },
@@ -499,33 +499,6 @@
    "note": "Dates from the UPSC Annual Calendar 2027. IES needs a postgraduate degree in Economics, Applied, Business Economics or Econometrics.",
    "link": "https://upsc.gov.in/examination-calendar",
    "src": "UPSC Annual Calendar 2027",
-   "official": true,
-   "added": "2026-12-13"
-  },
-  {
-   "id": "mse-phd-dec2026",
-   "type": "phd",
-   "title": "PhD in Economics (December 2026–January 2027 session)",
-   "org": "Madras School of Economics",
-   "unit": "Full-time and part-time PhD",
-   "inst": "Research institute",
-   "state": "Tamil Nadu",
-   "city": "Chennai",
-   "last": "2026-11-11",
-   "status": "open",
-   "dates": [
-    [
-     "Apply by",
-     "11 Nov 2026"
-    ],
-    [
-     "Test and interview",
-     "1 Dec 2026"
-    ]
-   ],
-   "note": "Closed. Listed for reference; MSE runs two PhD cycles a year.",
-   "link": "https://mse.ac.in/phd-admission/",
-   "src": "MSE website",
    "official": true,
    "added": "2026-12-13"
   },
@@ -697,6 +670,153 @@
    "link": "https://internshala.com/internships/political-economics-policy-research-internship/",
    "src": "Internshala (listing site)",
    "official": false,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iima-phd-econ-2027",
+   "type": "phd",
+   "title": "PhD in Management: Economics area (2027 intake)",
+   "org": "IIM Ahmedabad",
+   "unit": "Economics Area",
+   "inst": "IIT / IIM / NIT",
+   "state": "Gujarat",
+   "city": "Ahmedabad",
+   "last": "2027-01-18",
+   "status": "open",
+   "dates": [
+    [
+     "Applications opened",
+     "8 Sep 2026"
+    ],
+    [
+     "Apply by",
+     "18 Jan 2027, 5 PM IST"
+    ],
+    [
+     "Interviews (tentative)",
+     "March–April 2027"
+    ]
+   ],
+   "note": "Economics is one of 11 doctoral specialisations; GRE, GMAT, GATE or UGC-NET JRF in Economics is accepted in lieu of CAT. Final-year Master's or Bachelor's students may apply provisionally.",
+   "link": "https://iima.ac.in/announcement/sonline-application-admission-doctoral-programme-management-2027-open-now",
+   "src": "IIM Ahmedabad announcement",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "iimc-phd-econ-2027",
+   "type": "phd",
+   "title": "Doctoral Programme (PhD): Economics area, AY 2027-28",
+   "org": "IIM Calcutta",
+   "unit": "Economics Group",
+   "inst": "IIT / IIM / NIT",
+   "state": "West Bengal",
+   "city": "Kolkata",
+   "last": "2027-01-29",
+   "status": "open",
+   "dates": [
+    [
+     "Applications opened",
+     "5 Nov 2026"
+    ],
+    [
+     "Apply by",
+     "29 Jan 2027, 11:59 PM"
+    ],
+    [
+     "Interview calls",
+     "End of February 2027"
+    ],
+    [
+     "Interviews",
+     "3rd or 4th week of March 2027"
+    ],
+    [
+     "Offers",
+     "1st or 2nd week of April 2027"
+    ]
+   ],
+   "note": "Economics is an area of specialisation; GMAT, GRE, GATE in Economics, or UGC-NET in Economics, Mathematics or Statistics is accepted in lieu of CAT. Test scores must be valid on 29 Jan 2027.",
+   "link": "https://www.iimcal.ac.in/programmes/doctoral/admissions/admissions-schedule",
+   "src": "IIM Calcutta admissions schedule",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "nitap-faculty-2026",
+   "type": "faculty",
+   "title": "Assistant, Associate and Full Professor (Economics among Management specialisations)",
+   "org": "NIT Andhra Pradesh",
+   "unit": "School of Humanities & Management",
+   "inst": "IIT / IIM / NIT",
+   "state": "Andhra Pradesh",
+   "city": "Tadepalligudem",
+   "last": "2027-01-10",
+   "status": "open",
+   "dates": [
+    [
+     "Advertisement",
+     "10 Dec 2026"
+    ],
+    [
+     "Apply online",
+     "11 Dec 2026 – 10 Jan 2027, 11:59 PM"
+    ]
+   ],
+   "note": "Institute-wide drive (47 Asst. Prof. Grade-II contract, 20 Grade-I, 30 Associate, 7 Professor); Economics is listed under Management in the School of Humanities & Management. PhD required; check the notice's qualification rules for Management carefully before applying.",
+   "link": "https://nitandhra.ac.in/main/Announcements/2026/NIT_Andhra_Regular_Faculty_Notification_2026_Final_10.12.2026.pdf",
+   "src": "NIT Andhra Pradesh notification",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "icrier-internship",
+   "type": "intern",
+   "title": "Internship Programme",
+   "org": "ICRIER",
+   "unit": "Research programmes",
+   "inst": "Research institute",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Deadline",
+     "Rolling (applications reviewed as received)"
+    ]
+   ],
+   "note": "For students pursuing or recently completing postgraduate studies. Apply with a CV and a short note of interest through ICRIER's internship form; the page does not state duration or stipend.",
+   "link": "https://icrier.org/career/internship-opportunities/",
+   "src": "ICRIER careers page",
+   "official": true,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "csep-internship",
+   "type": "intern",
+   "title": "Research Internship (summer and winter)",
+   "org": "Centre for Social and Economic Progress (CSEP)",
+   "unit": "Research programmes",
+   "inst": "Research institute",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "last": "",
+   "status": "rolling",
+   "dates": [
+    [
+     "Intake",
+     "Summer and winter; exceptional applicants considered year-round"
+    ],
+    [
+     "Duration",
+     "Usually 6–8 weeks"
+    ]
+   ],
+   "note": "Open to undergraduate and graduate students; apply through the form on the CSEP internships page. Only shortlisted candidates are contacted; the page does not state a stipend.",
+   "link": "https://csep.org/internships/",
+   "src": "CSEP website",
+   "official": true,
    "added": "2026-12-13"
   }
  ]
