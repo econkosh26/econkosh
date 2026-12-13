@@ -2124,7 +2124,7 @@ const J=[
 $('jf').innerHTML=Object.entries(JF).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');
 const drawJ=()=>{const q=$('jq').value.trim().toLowerCase(),f=$('jf').value,o=$('jo').value;
 const rows=J.filter(j=>(f==='all'||j[3]===f)&&(o==='all'||j[2]===o)&&(!q||j.join(' ').toLowerCase().includes(q)));
-$('jlist').innerHTML=rows.map(j=>`<li style="--c:${JC[j[3]]}"><b><a href="${j[5]}">${esc(j[0])}</a></b><span>${esc(j[1])}</span><span>${esc(j[4])}</span><i>${j[2]==='in'?'Indian':'International'}</i><i>${esc(JF[j[3]])}</i>${j[6]?`<i>${esc(j[6])}</i>`:''}</li>`).join('')||'<li style="--c:var(--line)"><span>No journals match. Try another word or field.</span></li>';
+$('jlist').innerHTML=rows.map(j=>`<li style="--c:${JC[j[3]]}"><b><a href="${j[5]}" target="_blank" rel="noopener noreferrer">${esc(j[0])}</a></b><span>${esc(j[1])}</span><span>${esc(j[4])}</span><i>${j[2]==='in'?'Indian':'International'}</i><i>${esc(JF[j[3]])}</i>${j[6]?`<i>${esc(j[6])}</i>`:''}</li>`).join('')||'<li style="--c:var(--line)"><span>No journals match. Try another word or field.</span></li>';
 $('jcount').textContent=`Showing ${rows.length} of ${J.length} journals. Indexing changes every year, so confirm it on Scopus Sources and the ABDC list before submitting.`};
 ['jq','jf','jo'].forEach(id=>$(id).addEventListener('input',drawJ));drawJ();
 
@@ -2682,5 +2682,6 @@ const lb=$q('#langb');if(lb)lb.addEventListener('click',()=>setTimeout(()=>{if(w
 })();
 </script>
 
+<script>document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;let u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}if(/^https?:$/.test(u.protocol)&&u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}},true);</script>
 </body>
 </html>
