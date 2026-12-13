@@ -465,7 +465,7 @@ $('ekfb').addEventListener('submit',async e=>{e.preventDefault();if(busy)return;
   try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),15000);
     const res=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body),signal:ctl.signal});clearTimeout(tm);
     const j=await res.json().catch(()=>({}));
-    if(res.ok&&String(j.success)!=='false'){r.className='msg ok';r.textContent=t.ok;$('ekfb-m').value='';$('ekfb-c').textContent='0 / 3000'}else fail()}
+    if(res.ok&&String(j.success)!=='false'){r.className='msg ok';r.textContent=t.ok;$('ekfb-m').value='';$('ekfb-c').textContent='0 / 3000'}else if(/activat/i.test(j.message||'')){r.className='msg err';r.textContent='The suggestions box is being switched on. Please try again in a little while, or email econkosh@gmail.com.'}else fail()}
   catch(_){fail()}
   busy=false;go.disabled=false;go.textContent=t.go});
 paint()})();
