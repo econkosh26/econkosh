@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="Economics faculty jobs, research jobs, internships, PhD, Master&#x27;s and Bachelor&#x27;s admissions and exams across India, with deadlines and official links. Updated every 4 days.">
+<meta name="description" content="Economics faculty jobs, research jobs, internships, PhD, Master&#x27;s and Bachelor&#x27;s admissions and exams across India, with deadlines and official links. Updated every week.">
 <link rel="canonical" href="https://econkosh.pages.dev/jobs/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EconKosh">
 <meta property="og:title" content="EconKosh Jobs, Internships and Admissions">
-<meta property="og:description" content="Economics faculty jobs, research jobs, internships, PhD, Master&#x27;s and Bachelor&#x27;s admissions and exams across India, with deadlines and official links. Updated every 4 days.">
+<meta property="og:description" content="Economics faculty jobs, research jobs, internships, PhD, Master&#x27;s and Bachelor&#x27;s admissions and exams across India, with deadlines and official links. Updated every week.">
 <meta property="og:url" content="https://econkosh.pages.dev/jobs/">
 <meta property="og:image" content="https://econkosh.pages.dev/jobs/thumb.png">
 <meta property="og:image:width" content="1200">
@@ -68,14 +68,14 @@ nav .sp{flex:1}
 </style>
 <header class="hero"><div class="wrap">
 <h1 data-i="h1">Economics jobs, internships and admissions across India</h1>
-<p data-i="lead">Faculty posts, research and policy jobs, internships in government, research institutes and private firms, PhD, Master's and Bachelor's admissions and key exams, each with its last date and a link to the official notice. Checked every 4 days.</p>
+<p data-i="lead">Faculty posts, research and policy jobs, internships in government, research institutes and private firms, PhD, Master's and Bachelor's admissions and key exams, each with its last date and a link to the official notice. Checked every week.</p>
 <div class="stats" id="stats">
 <div class="c1"><b id="s-open">–</b><span data-i="s1">open now</span></div>
 <div class="c2"><b id="s-week">–</b><span data-i="s2">close within 7 days</span></div>
 <div class="c3"><b id="s-adm">–</b><span data-i="s3">admissions and exams ahead</span></div>
 <div class="c4"><b id="s-upd">–</b><span data-i="s4">last checked</span></div>
 </div>
-<div class="checked"><span><i class="dot"></i><span data-i="auto">Updated automatically every 4 days</span></span><span id="s-total"></span></div>
+<div class="checked"><span><i class="dot"></i><span data-i="auto">Updated automatically every week</span></span><span id="s-total"></span></div>
 </div></header>
 
 <style>
@@ -181,7 +181,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <section class="how"><div class="wrap">
 <h2 data-i="how_h">How this list stays current</h2>
 <div class="cols">
-<div><h3 data-i="how1">Checked every 4 days</h3><p data-i="how1p">Every 4 days the list is refreshed: new notices are added, last dates are corrected, and closed notices move out of view after a few weeks.</p></div>
+<div><h3 data-i="how1">Checked every week</h3><p data-i="how1p">Every week the list is refreshed: new notices are added, last dates are corrected, and closed notices move out of view after a few weeks.</p></div>
 <div><h3 data-i="how2">What is checked</h3><ul id="checks"></ul></div>
 <div><h3 data-i="how3">Always confirm before applying</h3><p data-i="how3p">Dates and eligibility can change through corrigenda. Notices marked “from a job portal” could not yet be matched to the institution's own page. Open the official notice before you apply or pay any fee.</p></div>
 </div>
@@ -244,7 +244,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const TYPES=[['all','All','सभी'],['faculty','Faculty jobs','शिक्षक पद'],['research','Research jobs','शोध नौकरियाँ'],['intern','Internships','इंटर्नशिप'],['govt','Government','सरकारी'],['phd','PhD admissions','पीएचडी प्रवेश'],['pg',"Master's admissions",'स्नातकोत्तर प्रवेश'],['ug',"Bachelor's admissions",'स्नातक प्रवेश'],['exam','Exams','परीक्षाएँ']];
 const TN=Object.fromEntries(TYPES.map(t=>[t[0],[t[1],t[2]]]));
-const HI={conf:'शैक्षणिक कार्यक्रम',su_k:'मुफ़्त खाता',su_p:'नोटिस सहेजने और नौकरियों व प्रवेश की अपनी सूची बनाने के लिए एक बार अपनी मुफ़्त EconKosh प्रोफ़ाइल बनाएँ।',su_name:'पूरा नाम',su_email:'ईमेल',su_role:'मैं हूँ',su_r0:'एक चुनें',su_r1:'स्नातक छात्र',su_r2:'स्नातकोत्तर छात्र',su_r3:'पीएचडी शोधार्थी',su_r4:'शिक्षक या प्रोफ़ेसर',su_r5:'शोधकर्ता या नीति विशेषज्ञ',su_r6:'अन्य',su_state:'राज्य (वैकल्पिक)',su_inst:'विश्वविद्यालय, कॉलेज या संस्था (वैकल्पिक)',su_later:'अभी नहीं',su_priv:'आपकी जानकारी केवल इस डिवाइस के इस ब्राउज़र में रहती है। EconKosh इसे न प्राप्त करता है, न साझा करता है। प्रोफ़ाइल मेनू से इसे कभी भी बदल या हटा सकते हैं।',brand2:'नौकरियाँ व इंटर्नशिप',back:'← EconKosh टूलकिट',h1:'पूरे भारत में अर्थशास्त्र की नौकरियाँ, इंटर्नशिप और प्रवेश',lead:'शिक्षक पद, शोध और नीति नौकरियाँ, सरकार, शोध संस्थानों और निजी कंपनियों में इंटर्नशिप, पीएचडी, स्नातकोत्तर और स्नातक प्रवेश तथा मुख्य परीक्षाएँ, हर एक की अंतिम तिथि और आधिकारिक सूचना के लिंक के साथ। हर 4 दिन में जाँची जाती हैं।',s1:'अभी खुली',s2:'7 दिनों में बंद',s3:'आगामी प्रवेश और परीक्षाएँ',s4:'अंतिम जाँच',auto:'हर 4 दिन में अपने-आप अपडेट',sh1:'खुली और आगामी',sh2:'7 दिनों में बंद होने वाली',sh5:'इस सप्ताह नई',sh3:'मेरी सहेजी हुई',sh4:'सब, बंद सहित',v1:'सूची',v2:'संस्थान अनुसार',v3:'अंतिम तिथियाँ',how_h:'यह सूची कैसे अद्यतन रहती है',how1:'हर 4 दिन में जाँच',how1p:'हर 4 दिन में सूची ताज़ा होती है: नई सूचनाएँ जोड़ी जाती हैं, अंतिम तिथियाँ सुधारी जाती हैं, और बंद सूचनाएँ कुछ सप्ताह बाद हटा दी जाती हैं।',how2:'क्या जाँचा जाता है',how3:'आवेदन से पहले हमेशा पुष्टि करें',how3p:'शुद्धिपत्र से तिथियाँ और पात्रता बदल सकती हैं। “जॉब पोर्टल से” चिह्नित सूचनाएँ अभी संस्थान के अपने पेज से मिलाई नहीं जा सकीं। आवेदन या शुल्क भरने से पहले आधिकारिक सूचना खोलें।',f1:'अर्थशास्त्रियों के लिए नौकरियाँ और प्रवेश',f2:'मुफ़्त। कोई साइन-अप नहीं। सहेजी सूचनाएँ केवल आपके ब्राउज़र में रहती हैं।',ph:'पद, विश्वविद्यालय, राज्य खोजें…'};
+const HI={conf:'शैक्षणिक कार्यक्रम',su_k:'मुफ़्त खाता',su_p:'नोटिस सहेजने और नौकरियों व प्रवेश की अपनी सूची बनाने के लिए एक बार अपनी मुफ़्त EconKosh प्रोफ़ाइल बनाएँ।',su_name:'पूरा नाम',su_email:'ईमेल',su_role:'मैं हूँ',su_r0:'एक चुनें',su_r1:'स्नातक छात्र',su_r2:'स्नातकोत्तर छात्र',su_r3:'पीएचडी शोधार्थी',su_r4:'शिक्षक या प्रोफ़ेसर',su_r5:'शोधकर्ता या नीति विशेषज्ञ',su_r6:'अन्य',su_state:'राज्य (वैकल्पिक)',su_inst:'विश्वविद्यालय, कॉलेज या संस्था (वैकल्पिक)',su_later:'अभी नहीं',su_priv:'आपकी जानकारी केवल इस डिवाइस के इस ब्राउज़र में रहती है। EconKosh इसे न प्राप्त करता है, न साझा करता है। प्रोफ़ाइल मेनू से इसे कभी भी बदल या हटा सकते हैं।',brand2:'नौकरियाँ व इंटर्नशिप',back:'← EconKosh टूलकिट',h1:'पूरे भारत में अर्थशास्त्र की नौकरियाँ, इंटर्नशिप और प्रवेश',lead:'शिक्षक पद, शोध और नीति नौकरियाँ, सरकार, शोध संस्थानों और निजी कंपनियों में इंटर्नशिप, पीएचडी, स्नातकोत्तर और स्नातक प्रवेश तथा मुख्य परीक्षाएँ, हर एक की अंतिम तिथि और आधिकारिक सूचना के लिंक के साथ। हर सप्ताह जाँची जाती हैं।',s1:'अभी खुली',s2:'7 दिनों में बंद',s3:'आगामी प्रवेश और परीक्षाएँ',s4:'अंतिम जाँच',auto:'हर सप्ताह अपने-आप अपडेट',sh1:'खुली और आगामी',sh2:'7 दिनों में बंद होने वाली',sh5:'इस सप्ताह नई',sh3:'मेरी सहेजी हुई',sh4:'सब, बंद सहित',v1:'सूची',v2:'संस्थान अनुसार',v3:'अंतिम तिथियाँ',how_h:'यह सूची कैसे अद्यतन रहती है',how1:'हर सप्ताह जाँच',how1p:'हर सप्ताह सूची ताज़ा होती है: नई सूचनाएँ जोड़ी जाती हैं, अंतिम तिथियाँ सुधारी जाती हैं, और बंद सूचनाएँ कुछ सप्ताह बाद हटा दी जाती हैं।',how2:'क्या जाँचा जाता है',how3:'आवेदन से पहले हमेशा पुष्टि करें',how3p:'शुद्धिपत्र से तिथियाँ और पात्रता बदल सकती हैं। “जॉब पोर्टल से” चिह्नित सूचनाएँ अभी संस्थान के अपने पेज से मिलाई नहीं जा सकीं। आवेदन या शुल्क भरने से पहले आधिकारिक सूचना खोलें।',f1:'अर्थशास्त्रियों के लिए नौकरियाँ और प्रवेश',f2:'मुफ़्त। कोई साइन-अप नहीं। सहेजी सूचनाएँ केवल आपके ब्राउज़र में रहती हैं।',ph:'पद, विश्वविद्यालय, राज्य खोजें…'};
 const UI={en:{allStates:'All states',allInst:'All institutions',shown:n=>`${n} notice${n===1?'':'s'} shown`,total:n=>`${n} notices on file`,official:'Official notice',save:'Save',saved:'Saved',copy:'Copy',src:'Source',portal:'From a job portal: confirm on the official site',none:'No notices match these filters.',closes:d=>d===0?'Closes today':d===1?'Closes tomorrow':`${d} days left`,exam:d=>d===0?'Exam today':`Exam in ${d} days`,closed:'Closed',rolling:'Rolling',upcoming:'Upcoming',open:'Open',new:'New',copied:'Copied',inst_n:n=>`${n} institution${n===1?'':'s'}`,tl_h:['Last date','Notice'],later:'Later or no fixed date',today:'Today',past:'Recently closed',err:'Could not load the notices. Please reload the page.',opens:'Apply'},
 hi:{allStates:'सभी राज्य',allInst:'सभी संस्थान',shown:n=>`${n} सूचनाएँ दिख रही हैं`,total:n=>`कुल ${n} सूचनाएँ`,official:'आधिकारिक सूचना',save:'सहेजें',saved:'सहेजा',copy:'कॉपी',src:'स्रोत',portal:'जॉब पोर्टल से: आधिकारिक साइट पर पुष्टि करें',none:'इन फ़िल्टरों से कोई सूचना नहीं मिली।',closes:d=>d===0?'आज बंद':d===1?'कल बंद':`${d} दिन बाकी`,exam:d=>d===0?'परीक्षा आज':`परीक्षा ${d} दिन में`,closed:'बंद',rolling:'लगातार खुली',upcoming:'आगामी',open:'खुली',new:'नई',copied:'कॉपी हो गया',inst_n:n=>`${n} संस्थान`,tl_h:['अंतिम तिथि','सूचना'],later:'बाद में या कोई निश्चित तिथि नहीं',today:'आज',past:'हाल में बंद',err:'सूचनाएँ लोड नहीं हो सकीं। पेज फिर से खोलें।',opens:'आवेदन'}};
 const INST_ORDER=['Central University','State University','College','IIT / IIM / NIT','Private University','Research institute','Private company','Government','Exam body'];
